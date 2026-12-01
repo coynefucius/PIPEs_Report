@@ -1,0 +1,15 @@
+Description:           Daily Index of EDGAR Dissemination Feed by Company Name
+Last Data Received:    November 30, 2026
+Comments:              webmaster@sec.gov
+Anonymous FTP:         ftp://ftp.sec.gov/edgar/
+ 
+ 
+ 
+ 
+CIK|Company Name|Form Type|Date Filed|File Name
+--------------------------------------------------------------------------------
+1|TEST ISSUER ONE INC|8-K|20261130|edgar/data/1/0000000001-26-000001.txt
+2|TEST ISSUER TWO CORP|8-K/A|20261130|edgar/data/2/0000000002-26-000002.txt
+3|TEST FUND LP|SC 13G|20261130|edgar/data/3/0000000009-26-000009.txt
+4|TEST ISSUER TWO CORP SUBSIDIARY|8-K|20261130|edgar/data/4/0000000002-26-000002.txt
+5|TEST FPI LTD|6-K|20261130|edgar/data/5/0000000005-26-000005.txt

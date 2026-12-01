@@ -1,0 +1,249 @@
+{
+ "took": 454,
+ "timed_out": false,
+ "_shards": {
+  "total": 50,
+  "successful": 50,
+  "skipped": 0,
+  "failed": 0
+ },
+ "hits": {
+  "total": {
+   "value": 3,
+   "relation": "eq"
+  },
+  "max_score": null,
+  "hits": [
+   {
+    "_index": "edgar_file",
+    "_id": "0002065708-26-000017:andg-20261130.htm",
+    "_score": null,
+    "_source": {
+     "ciks": [
+      "0002065708"
+     ],
+     "period_ending": "2026-11-30",
+     "file_num": [
+      "001-43014"
+     ],
+     "display_names": [
+      "Andersen Group Inc.  (ANDG)  (CIK 0002065708)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "8-K"
+     ],
+     "file_date": "2026-11-30",
+     "biz_states": [
+      "CA"
+     ],
+     "sics": [
+      "7389"
+     ],
+     "form": "8-K",
+     "adsh": "0002065708-26-000017",
+     "film_num": [
+      "261612739"
+     ],
+     "biz_locations": [
+      "San Francisco, CA"
+     ],
+     "file_type": "8-K",
+     "ma_i_individual": null,
+     "file_description": "8-K",
+     "inc_states": [
+      "DE"
+     ],
+     "items": [
+      "5.02"
+     ]
+    },
+    "sort": [
+     1795996800000,
+     "0002065708-26-000017:andg-20261130.htm"
+    ]
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0002065708-26-000016:andg-20261002.htm",
+    "_score": null,
+    "_source": {
+     "ciks": [
+      "0002065708"
+     ],
+     "period_ending": "2026-10-02",
+     "file_num": [
+      "001-43014"
+     ],
+     "display_names": [
+      "Andersen Group Inc.  (ANDG)  (CIK 0002065708)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "8-K"
+     ],
+     "file_date": "2026-11-30",
+     "biz_states": [
+      "CA"
+     ],
+     "sics": [
+      "7389"
+     ],
+     "form": "8-K/A",
+     "adsh": "0002065708-26-000016",
+     "film_num": [
+      "261612714"
+     ],
+     "biz_locations": [
+      "San Francisco, CA"
+     ],
+     "file_type": "8-K/A",
+     "ma_i_individual": null,
+     "file_description": "8-K/A",
+     "inc_states": [
+      "DE"
+     ],
+     "items": [
+      "3.02"
+     ]
+    },
+    "sort": [
+     1795996800000,
+     "0002065708-26-000016:andg-20261002.htm"
+    ]
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001999371-26-026547:levi-8k_112326.htm",
+    "_score": null,
+    "_source": {
+     "ciks": [
+      "0000094845"
+     ],
+     "period_ending": "2026-11-23",
+     "file_num": [
+      "001-06631"
+     ],
+     "display_names": [
+      "LEVI STRAUSS & CO  (LEVI)  (CIK 0000094845)"
+     ],
+     "xsl": null,
+     "sequence": 1,
+     "root_forms": [
+      "8-K"
+     ],
+     "file_date": "2026-11-30",
+     "biz_states": [
+      "CA"
+     ],
+     "sics": [
+      "2300"
+     ],
+     "form": "8-K",
+     "adsh": "0001999371-26-026547",
+     "film_num": [
+      "261612889"
+     ],
+     "biz_locations": [
+      "San Francisco, CA"
+     ],
+     "file_type": "8-K",
+     "ma_i_individual": null,
+     "file_description": "CURRENT REPORT",
+     "inc_states": [
+      "DE"
+     ],
+     "items": [
+      "5.02",
+      "7.01",
+      "9.01"
+     ]
+    },
+    "sort": [
+     1795996800000,
+     "0001999371-26-026547:levi-8k_112326.htm"
+    ]
+   }
+  ]
+ },
+ "query": {
+  "_source": {
+   "exclude": [
+    "doc_text"
+   ]
+  },
+  "query": {
+   "bool": {
+    "must": [],
+    "must_not": [],
+    "should": [],
+    "filter": [
+     {
+      "terms": {
+       "root_forms": [
+        "8-K"
+       ]
+      }
+     },
+     {
+      "term": {
+       "sequence": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "range": {
+       "file_date": {
+        "gte": "2026-11-30",
+        "lte": "2026-11-30"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "from": 0,
+  "size": 100,
+  "aggregations": {
+   "form_filter": {
+    "terms": {
+     "field": "root_forms",
+     "size": 30
+    }
+   },
+   "entity_filter": {
+    "terms": {
+     "field": "display_names.raw",
+     "size": 30
+    }
+   },
+   "sic_filter": {
+    "terms": {
+     "field": "sics",
+     "size": 30
+    }
+   },
+   "biz_states_filter": {
+    "terms": {
+     "field": "biz_states",
+     "size": 30
+    }
+   }
+  },
+  "sort": [
+   {
+    "file_date": {
+     "order": "desc"
+    }
+   },
+   {
+    "_id": {
+     "order": "desc"
+    }
+   }
+  ]
+ }
+}
