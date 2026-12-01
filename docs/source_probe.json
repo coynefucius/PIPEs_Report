@@ -1,0 +1,342 @@
+[
+  {
+    "source": "EDGAR daily index",
+    "group": "SEC EDGAR",
+    "method": "HTTPS, declared User-Agent",
+    "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/",
+    "status": "blocked_input",
+    "http_status": null,
+    "detail": "not sent: www.sec.gov answers 403 'Undeclared Automated Tool' to any User-Agent without a contact email; set SEC_USER_AGENT (SPEC \u00a70)",
+    "checked_at": "2026-12-01T23:57:09+00:00"
+  },
+  {
+    "source": "EDGAR full index",
+    "group": "SEC EDGAR",
+    "method": "HTTPS, declared User-Agent",
+    "url": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR3/",
+    "status": "blocked_input",
+    "http_status": null,
+    "detail": "not sent: www.sec.gov answers 403 'Undeclared Automated Tool' to any User-Agent without a contact email; set SEC_USER_AGENT (SPEC \u00a70)",
+    "checked_at": "2026-12-01T23:57:09+00:00"
+  },
+  {
+    "source": "EDGAR filing archives (8-K, 6-K, 424B, S-1/F-1, Form D XML, 13D/G, Forms 3/4, Form 25, EFFECT)",
+    "group": "SEC EDGAR",
+    "method": "HTTPS, declared User-Agent",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/",
+    "status": "blocked_input",
+    "http_status": null,
+    "detail": "not sent: www.sec.gov answers 403 'Undeclared Automated Tool' to any User-Agent without a contact email; set SEC_USER_AGENT (SPEC \u00a70)",
+    "checked_at": "2026-12-01T23:57:09+00:00"
+  },
+  {
+    "source": "EDGAR submissions API",
+    "group": "SEC EDGAR",
+    "method": "JSON (data.sec.gov)",
+    "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:09+00:00"
+  },
+  {
+    "source": "EDGAR XBRL companyfacts API",
+    "group": "SEC EDGAR",
+    "method": "JSON (data.sec.gov)",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:09+00:00"
+  },
+  {
+    "source": "EDGAR full-text search (EFTS)",
+    "group": "SEC EDGAR",
+    "method": "JSON GET (undocumented)",
+    "url": "https://efts.sec.gov/LATEST/search-index?q=%22standby%20equity%20purchase%20agreement%22",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:09+00:00"
+  },
+  {
+    "source": "SEC SRO rule filings and rulemaking pages",
+    "group": "Regulatory",
+    "method": "HTTPS, declared User-Agent",
+    "url": "https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking",
+    "status": "blocked_input",
+    "http_status": null,
+    "detail": "not sent: www.sec.gov answers 403 'Undeclared Automated Tool' to any User-Agent without a contact email; set SEC_USER_AGENT (SPEC \u00a70)",
+    "checked_at": "2026-12-01T23:57:09+00:00"
+  },
+  {
+    "source": "Nasdaq Trader symbol directory: Nasdaq-listed",
+    "group": "Exchanges",
+    "method": "Pipe-delimited text file",
+    "url": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:10+00:00"
+  },
+  {
+    "source": "Nasdaq Trader symbol directory: other-listed (NYSE, NYSE American, Arca, Cboe)",
+    "group": "Exchanges",
+    "method": "Pipe-delimited text file",
+    "url": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:11+00:00"
+  },
+  {
+    "source": "Nasdaq trading halts",
+    "group": "Exchanges",
+    "method": "RSS",
+    "url": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:12+00:00"
+  },
+  {
+    "source": "Nasdaq non-compliant company list (page shell only; data API needs parameters, Phase 4b)",
+    "group": "Exchanges",
+    "method": "Web page (JS-rendered; moved to nasdaq.com)",
+    "url": "https://www.nasdaq.com/market-activity/stocks/non-compliant-company-list",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:13+00:00"
+  },
+  {
+    "source": "Nasdaq Listing Center",
+    "group": "Exchanges",
+    "method": "Web",
+    "url": "https://listingcenter.nasdaq.com/home.aspx?ReturnUrl=%2F",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:14+00:00"
+  },
+  {
+    "source": "Nasdaq rulebook (5000 series)",
+    "group": "Exchanges",
+    "method": "Web",
+    "url": "https://listingcenter.nasdaq.com/rulebook/nasdaq/rules/nasdaq-5000-series",
+    "status": "not_reachable",
+    "http_status": 403,
+    "detail": "403: bot protection or access denied for automated clients",
+    "checked_at": "2026-12-01T23:57:15+00:00"
+  },
+  {
+    "source": "NYSE delistings / regulation",
+    "group": "Exchanges",
+    "method": "Web",
+    "url": "https://www.nyse.com/regulation/delistings",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:16+00:00"
+  },
+  {
+    "source": "NYSE rule filings",
+    "group": "Regulatory",
+    "method": "Web",
+    "url": "https://www.nyse.com/regulation/rule-filings",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:17+00:00"
+  },
+  {
+    "source": "NYSE Listed Company Manual",
+    "group": "Exchanges",
+    "method": "Web",
+    "url": "https://nyseguide.srorules.com/listed-company-manual",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:20+00:00"
+  },
+  {
+    "source": "NYSE American Company Guide",
+    "group": "Exchanges",
+    "method": "Web",
+    "url": "https://nyseamericanguide.srorules.com/company-guide",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:22+00:00"
+  },
+  {
+    "source": "Federal Register API",
+    "group": "Regulatory",
+    "method": "JSON API",
+    "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=1",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:22+00:00"
+  },
+  {
+    "source": "FINRA regulatory notices",
+    "group": "Regulatory",
+    "method": "Web",
+    "url": "https://www.finra.org/rules-guidance/notices",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:23+00:00"
+  },
+  {
+    "source": "DTCC important notices",
+    "group": "Regulatory",
+    "method": "Web",
+    "url": "https://www.dtcc.com/legal/important-notices",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:24+00:00"
+  },
+  {
+    "source": "OTC Markets",
+    "group": "Post-delisting venue",
+    "method": "Web (licensed data needed for prices)",
+    "url": "https://www.otcmarkets.com/",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:25+00:00"
+  },
+  {
+    "source": "GlobeNewswire",
+    "group": "Press releases",
+    "method": "Web (prefer EDGAR EX-99.1)",
+    "url": "https://www.globenewswire.com/",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:26+00:00"
+  },
+  {
+    "source": "PR Newswire",
+    "group": "Press releases",
+    "method": "Web (prefer EDGAR EX-99.1)",
+    "url": "https://www.prnewswire.com/",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:27+00:00"
+  },
+  {
+    "source": "Business Wire",
+    "group": "Press releases",
+    "method": "Web (prefer EDGAR EX-99.1)",
+    "url": "https://www.businesswire.com/",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:28+00:00"
+  },
+  {
+    "source": "ACCESS Newswire (formerly ACCESSWIRE)",
+    "group": "Press releases",
+    "method": "Web (prefer EDGAR EX-99.1)",
+    "url": "https://www.accessnewswire.com/",
+    "status": "not_reachable",
+    "http_status": 403,
+    "detail": "403: bot protection or access denied for automated clients",
+    "checked_at": "2026-12-01T23:57:29+00:00"
+  },
+  {
+    "source": "U.S. Treasury daily par yield curve",
+    "group": "Rates (Black-Scholes inputs)",
+    "method": "Web table / CSV",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:30+00:00"
+  },
+  {
+    "source": "FRED (Treasury constant-maturity series)",
+    "group": "Rates (Black-Scholes inputs)",
+    "method": "CSV",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+    "status": "reachable",
+    "http_status": 200,
+    "detail": "",
+    "checked_at": "2026-12-01T23:57:31+00:00"
+  },
+  {
+    "source": "Anthropic API",
+    "group": "Extraction",
+    "method": "HTTPS API (key in env ANTHROPIC_API_KEY)",
+    "url": "https://api.anthropic.com/",
+    "status": "blocked_input",
+    "http_status": 404,
+    "detail": "endpoint reachable; ANTHROPIC_API_KEY not set",
+    "checked_at": "2026-12-01T23:57:32+00:00"
+  },
+  {
+    "source": "PrivateRaise (The Deal) website",
+    "group": "Vendors",
+    "method": "Web login / CSV export / PIPE Daily email",
+    "url": "https://www.thedeal.com/solutions/privateraise/",
+    "status": "manual",
+    "http_status": 403,
+    "detail": "website: 403: bot protection or access denied for automated clients; data access: gmail_pipe_daily",
+    "checked_at": "2026-12-01T23:57:33+00:00"
+  },
+  {
+    "source": "DilutionTracker website",
+    "group": "Vendors",
+    "method": "Web login / export",
+    "url": "https://dilutiontracker.com/",
+    "status": "blocked_input",
+    "http_status": 200,
+    "detail": "website reachable; data access: no login/export provided yet",
+    "checked_at": "2026-12-01T23:57:34+00:00"
+  },
+  {
+    "source": "ListingTrack website",
+    "group": "Vendors",
+    "method": "Web login / Excel export / newsletter",
+    "url": "https://www.listingtrack.io/",
+    "status": "blocked_input",
+    "http_status": 403,
+    "detail": "website: 403: bot protection or access denied for automated clients; data access: no login/export provided yet",
+    "checked_at": "2026-12-01T23:57:35+00:00"
+  },
+  {
+    "source": "SPACInsider website",
+    "group": "Vendors",
+    "method": "Web login / export / MCP",
+    "url": "https://www.spacinsider.com/",
+    "status": "blocked_input",
+    "http_status": 200,
+    "detail": "website reachable; data access: no login/export provided yet",
+    "checked_at": "2026-12-01T23:57:36+00:00"
+  },
+  {
+    "source": "SPAC Research website",
+    "group": "Vendors",
+    "method": "Web login / export",
+    "url": "https://www.spacresearch.com/",
+    "status": "blocked_input",
+    "http_status": 200,
+    "detail": "website reachable; data access: no login/export provided yet",
+    "checked_at": "2026-12-01T23:57:37+00:00"
+  },
+  {
+    "source": "Boardroom Alpha website",
+    "group": "Vendors",
+    "method": "Web login / export / API",
+    "url": "https://www.boardroomalpha.com/",
+    "status": "blocked_input",
+    "http_status": 200,
+    "detail": "website reachable; data access: no login/export provided yet",
+    "checked_at": "2026-12-01T23:57:38+00:00"
+  }
+]
