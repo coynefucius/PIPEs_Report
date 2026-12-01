@@ -1,0 +1,101 @@
+# Non-secret configuration. Secrets go in .env (see .env.example), never here.
+# Values marked FILL IN come from SPEC §0 and are still open.
+
+publisher:
+  name: Clover Capital Advisors LLC
+  short_name: Clover Capital
+  report_title: null            # FILL IN (working title: "Clover Capital Structured Equity Quarterly")
+  source_line: "Source: SEC EDGAR filings; Clover Capital Advisors analysis"
+  disclose_affiliation: false   # SPEC §19
+  brand_assets_dir: null        # FILL IN; if none, propose a Clover identity in Phase 6
+
+paths:
+  data_dir: ./data              # overridden by env PIPES_DATA_DIR; raw data never goes in git
+
+sec:
+  # The User-Agent is read from env SEC_USER_AGENT ("<Org name> <contact email>").
+  # www.sec.gov rejects any User-Agent without a contact email.
+  max_requests_per_second: 8    # SEC fair-access limit is 10/s; SPEC §4 caps us at 8
+  burst: 1                      # smooth pacing: never more than 8 requests in any 1-second window
+  max_retries: 6
+  backoff_base_seconds: 1.0
+  backoff_max_seconds: 120
+  timeout_seconds: 30
+  cache_ttl_seconds:
+    submissions: 86400          # data.sec.gov/submissions
+    companyfacts: 86400         # data.sec.gov/api/xbrl
+    efts: 3600                  # full-text search
+    current_index: 3600         # daily index for today/yesterday; older daily indexes are immutable
+
+web:
+  # Polite limiter for non-SEC public sites (exchanges, Federal Register, FINRA, DTCC, Treasury)
+  max_requests_per_second: 1
+  user_agent: "pipereport/0.1 (market research data pipeline)"
+
+llm:
+  bulk_model: claude-sonnet-5-5
+  adjudication_model: claude-opus-5-5
+  narrative_model: claude-opus-5-5
+  temperature: 0
+
+scope:
+  backfill_start: 2023-01-01
+  pilot_quarter: 2026Q3
+  first_paid_edition: 2026Q4
+  min_deal_size_usd_league: 1000000
+  market_cap_buckets_usd:       # lower bound inclusive, upper bound exclusive
+    nano: [0, 50000000]
+    micro: [50000000, 300000000]
+    small: [300000000, 2000000000]
+    large: [2000000000, null]
+
+discovery:
+  recall_target: 0.95
+  vendor_match_window_business_days: 10
+
+qa:
+  league_row_verification_threshold: 0.90
+  golden_set_key_field_accuracy: 0.98
+  golden_set_other_field_accuracy: 0.95
+  reextract_sample_pct: 0.10
+  reextract_sample_min: 25
+  vendor_reconciliation_gap_pct: 0.05
+
+ops:
+  freeze_business_days_after_quarter_end: 10
+  publish_business_days_after_quarter_end: 15
+
+vendors:
+  # access: how we receive data (export files Brian drops in export_dir, Gmail newsletter, MCP).
+  # subscription_holder: Helena or Clover (SPEC §4, §19). null = not yet confirmed.
+  privateraise:
+    access: gmail_pipe_daily    # PIPE Daily from alert@privateraise.com confirmed in Gmail; CSV export not yet provided
+    gmail_query: "from:alert@privateraise.com subject:\"PIPE Daily\""
+    export_dir: null
+    subscription_holder: null   # appears to be Helena (delivered to a Helena mailbox); confirm
+  dilutiontracker:
+    access: null
+    export_dir: null
+    subscription_holder: null
+  listingtrack:
+    access: null
+    export_dir: null
+    subscription_holder: null
+  spacinsider:
+    access: null
+    export_dir: null
+    subscription_holder: null
+  spac_research:
+    access: null
+    export_dir: null
+    subscription_holder: null
+  boardroom_alpha:
+    access: null
+    export_dir: null
+    subscription_holder: null
+
+market_data:
+  provider: null                # FILL IN (Bloomberg / FactSet / API vendor); accessed through the prices interface
+
+internal_edition:
+  enabled: false                # SPEC §20; internal builds write to a separate output folder

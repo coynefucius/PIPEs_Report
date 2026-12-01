@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/
+*.duckdb
+*.duckdb.wal
+out/
+out_internal/
+.DS_Store
