@@ -2,7 +2,7 @@
 
 **Phase 0 is signed off except one item:** the SEC daily-index route still needs `SEC_USER_AGENT` (see
 blockers). **Phase 1 is built but not yet run.** While waiting, groundwork for Phases 2, 3, 4 and 4b
-was built and tested. 86 offline tests pass.
+was built and tested. 158 offline tests pass.
 
 ## Blockers (all on Brian)
 
@@ -38,7 +38,8 @@ was built and tested. 86 offline tests pass.
 | 3 | Entity resolution (exact → fuzzy → human, never auto-merge below 0.97 or against unverified aliases), vehicle → manager rollups, successor history, merge log; league-table credit engine (full + apportioned, estimates flagged, ELOCs kept out of PIPE $, prior-quarter rank, % verified, 90% gate) | `entities/`, `league/`, migration 4 |
 | 4 | Base price (session-aware, review flags), post-deal returns vs index, Black-Scholes, realized vol, Treasury curve, effective discount, dilution, buckets; `prices` interface with a CSV source for Bloomberg exports | `metrics/`, `prices/` |
 | 4b | Cusp indicators and score (weights in config) | `listing/cusp.py` |
-| 4b | Regulatory tracker and listing-rule table: research agents verifying every SPEC §12.3 item and rulebook threshold from primary sources | `reference/` (in progress) |
+| 4b | Regulatory tracker: 24 items verified against primary sources (SEC orders via GovInfo, exchange filings, DTC), each with verbatim quotes and a verdict on every SPEC §12.3 baseline claim; corrections logged in D-023 | `reference/reg_items_*.json` |
+| 4b | Listing-rule table: 70 continued-listing standards (Nasdaq 36, NYSE 20, NYSE American 14) with thresholds, status and verbatim quotes; Nasdaq rows rest on SEC orders and Nasdaq guides because the rulebook blocks automated clients (D-021) | `reference/listing_rules.json` |
 | 6 | Prose number checker (SPEC §2.8) | `report/numbers.py` |
 | ops | Parquet snapshots with manifest hashes; publish to the data repo once approved | `storage/snapshot.py`, `make snapshot` |
 
