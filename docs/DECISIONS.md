@@ -78,8 +78,13 @@ recorded here with its date and reason. Newest first.
   repository** as Parquet snapshots (`EXPORT DATABASE`) after each run, plus one GitHub Release per edition
   holding the DuckDB file and an archive of every filing document the edition cites. Reasons: no new
   credentials (GitHub already works from cloud sessions and scheduled runs), full version history as an
-  audit trail, private, free at this size. Move to a cloud bucket if snapshots outgrow ~2 GB. Needs
-  Brian's OK to create the repository.
+  audit trail, private, free at this size. Move to a cloud bucket if snapshots outgrow ~2 GB.
+  Approved by Brian 2026-12-02. Repository: `coynefucius/pipes_report_data` (private), created by Brian
+  because the session's GitHub connection cannot create repositories. `make snapshot` publishes `db/`
+  plus parsed vendor records under `vendor/`.
+- **D-015a Vendor content stays out of this repository.** This code repository is public on GitHub
+  (checked 2026-12-02), so vendor-derived counts and listings live only in the private data repository
+  and `data/` (gitignored).
 
 ## 2026-12-01: Phase 0
 

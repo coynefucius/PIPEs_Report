@@ -133,8 +133,12 @@ def cmd_snapshot(args: argparse.Namespace) -> int:
     print(f"snapshot {out}: {m['row_counts']}")
     repo = settings.get("storage.data_repo")
     if repo:
-        commit = publish(out, settings.data_dir / "snapshot_repo", repo, f"Snapshot {stamp} (code {m['code_commit']})")
-        print(f"published to {repo} at {commit}")
+        vendor_dir = settings.data_dir / "vendor" / "privateraise" / "pipe_daily"
+        extra = {"vendor/privateraise/pipe_daily": sorted(vendor_dir.glob("records_*.jsonl"))
+                 + sorted(vendor_dir.glob("manifest_*.jsonl"))}
+        commit = publish(out, settings.data_dir / "snapshot_repo", repo,
+                         f"Snapshot {stamp} (code {m['code_commit']})", extra)
+        print(f"published to {repo} at {commit}" if commit else "data repo already up to date")
     else:
         print("storage.data_repo not configured: snapshot kept locally only")
     return 0

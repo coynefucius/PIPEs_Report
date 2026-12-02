@@ -2,7 +2,7 @@
 
 **Phase 0 is signed off except one item:** the SEC daily-index route still needs `SEC_USER_AGENT` (see
 blockers). **Phase 1 is built but not yet run.** While waiting, groundwork for Phases 2, 3, 4 and 4b
-was built and tested. 158 offline tests pass.
+was built and tested. 159 offline tests pass.
 
 ## Blockers (all on Brian)
 
@@ -10,10 +10,13 @@ was built and tested. 158 offline tests pass.
    writing the email itself. Brian sets it in `.env` (a `!` command in the session) and as an
    environment variable in the cloud environment settings. Blocks the Phase 1 run and all EDGAR documents.
 2. **`ANTHROPIC_API_KEY`** as an environment variable in the environment settings (Phase 2 extraction).
-3. **OK to create the private GitHub data repository** for snapshots (D-015).
-4. **Vendor exports via Chrome.** Not reachable from the cloud session; needs a Claude session on
+3. **Create the private GitHub data repository** `coynefucius/pipes_report_data` (approved; the session's
+   GitHub connection cannot create repositories) and give the Claude GitHub App access to it.
+4. **This repository is public.** It holds the spec, internal decisions and counsel flags. Recommend
+   switching it to private.
+5. **Vendor exports via Chrome.** Not reachable from the cloud session; needs a Claude session on
    Brian's computer that saves exports to a shared folder (D-013).
-5. **Bloomberg pull** per `docs/MARKET_DATA_REQUEST.md` (Phase 4), plus counsel's view on Bloomberg licensing (D-014).
+6. **Bloomberg pull** per `docs/MARKET_DATA_REQUEST.md` (Phase 4), plus counsel's view on Bloomberg licensing (D-014).
 
 ## Phase 1 (Discovery): built, waiting on the SEC User-Agent
 
@@ -23,12 +26,10 @@ was built and tested. 158 offline tests pass.
   rules R1–R8.
 - `make recall MONTH=2026-10`: matches PrivateRaise placements to EDGAR candidates, fills `gap_queue`,
   writes an internal report under `data/reports/phase1/`.
-- **Benchmark ready:** 32 PrivateRaise PIPE Daily issues (Oct 1 – Nov 13) parsed into 496 listings,
-  338 distinct placements, of which **154 have an October 2026 closing/announced date** (123 closed,
-  29 definitive agreement, 1 announced, 1 cancelled). Types: 88 PIPE (unregistered), 58 registered
-  direct, 5 Rule 144A, 3 registered direct CMPO. PIPE Daily lists no investors and only placements
-  matching the subscription's selection settings (no ELOCs/ATMs appeared), so recall is measured
-  against that filtered set.
+- **Benchmark ready:** PrivateRaise PIPE Daily issues for Oct 1 – Nov 13 are parsed into vendor
+  records. Counts and details are vendor content and stay in the private data repository and
+  `data/reports/phase1/`, not in this repository. PIPE Daily lists only placements matching the
+  subscription's selection settings, so recall is measured against that filtered set.
 
 ## Built ahead of schedule (tested; inputs pending)
 

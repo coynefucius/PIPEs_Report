@@ -74,17 +74,47 @@ def import_snapshot(snapshot_dir: Path, db_path: Path) -> dict[str, int]:
     return counts
 
 
-def publish(snapshot_dir: Path, clone_dir: Path, repo_url: str, message: str) -> str:
-    """Copy a snapshot into a clone of the data repo as `db/`, commit and push. Returns the new commit."""
+DATA_REPO_README = """# pipes_report_data (private)
+
+Durable data for the PIPEs report pipeline (code: the PIPEs_Report repository). Written by
+`make snapshot`; never edit by hand.
+
+- `db/`: the latest DuckDB database exported as Parquet, with `manifest.json` (row counts, file
+  hashes, code commit). Restore with `pipereport.storage.snapshot.import_snapshot`. Git history keeps
+  every earlier snapshot.
+- `vendor/`: parsed vendor records (PrivateRaise PIPE Daily). Licensed vendor content: internal use
+  only, never copied into client deliverables.
+
+Raw EDGAR filings are not stored here: they are re-downloaded on demand and checked against the
+sha256 recorded in the database.
+"""
+
+
+def publish(snapshot_dir: Path, clone_dir: Path, repo_url: str, message: str,
+            extra: dict[str, list[Path]] | None = None) -> str | None:
+    """Copy a snapshot into a clone of the data repo as `db/` (plus `extra` files under the given
+    folder names), commit and push. Returns the new commit, or None when nothing changed."""
     clone_dir = Path(clone_dir)
     if not (clone_dir / ".git").exists():
-        subprocess.run(["git", "clone", repo_url, str(clone_dir)], check=True)
+        clone_dir.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["git", "clone", "-q", repo_url, str(clone_dir)], check=True)
+    git = ["git", "-C", str(clone_dir)]
+    subprocess.run(git + ["pull", "-q", "--ff-only"], check=False)
     target = clone_dir / "db"
     if target.exists():
         shutil.rmtree(target)
     shutil.copytree(snapshot_dir, target)
-    subprocess.run(["git", "-C", str(clone_dir), "add", "-A"], check=True)
-    subprocess.run(["git", "-C", str(clone_dir), "commit", "-q", "-m", message], check=True)
-    subprocess.run(["git", "-C", str(clone_dir), "push", "-q"], check=True)
-    return subprocess.run(["git", "-C", str(clone_dir), "rev-parse", "HEAD"], capture_output=True, text=True,
-                          check=True).stdout.strip()
+    for folder, files in (extra or {}).items():
+        dest = clone_dir / folder
+        dest.mkdir(parents=True, exist_ok=True)
+        for f in files:
+            shutil.copy2(f, dest / Path(f).name)
+    readme = clone_dir / "README.md"
+    if not readme.exists() or "pipes_report_data" not in readme.read_text(errors="replace"):
+        readme.write_text(DATA_REPO_README)
+    subprocess.run(git + ["add", "-A"], check=True)
+    if subprocess.run(git + ["diff", "--cached", "--quiet"]).returncode == 0:
+        return None
+    subprocess.run(git + ["commit", "-q", "-m", message], check=True)
+    subprocess.run(git + ["push", "-q", "origin", "HEAD"], check=True)
+    return subprocess.run(git + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
