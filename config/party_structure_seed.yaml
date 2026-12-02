@@ -1,0 +1,13 @@
+# Vehicle -> manager rollups and firm name history named in SPEC §8. Dates are left null until
+# verified against filings or the firms' own announcements; `source` says where the fact came from.
+rollups:
+  - {vehicle: "YA II PN, Ltd.", manager: "Yorkville Advisors Global", source: "SPEC §8 example"}
+  - {vehicle: "CVI Investments, Inc.", manager: "Heights Capital Management", source: "SPEC §8 example"}
+  - {vehicle: "Lind Global Fund", manager: "The Lind Partners", source: "SPEC §8 example"}
+history:
+  - {name: "Schulte Roth & Zabel", successor: "McDermott Will & Schulte", event: merger, party_type: law_firm,
+     valid_from: null, valid_to: null, source: "SPEC §8: combined with McDermott Will & Emery in 2025; date to verify"}
+  - {name: "McDermott Will & Emery", successor: "McDermott Will & Schulte", event: merger, party_type: law_firm,
+     valid_from: null, valid_to: null, source: "SPEC §8; date to verify"}
+  - {name: "Marcum", successor: "CBIZ", event: acquisition, party_type: auditor,
+     valid_from: null, valid_to: null, source: "SPEC §8: CBIZ acquired Marcum; date to verify"}

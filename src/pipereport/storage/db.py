@@ -251,6 +251,57 @@ MIGRATIONS: list[tuple[int, str, str]] = [
             recorded_at    TIMESTAMP DEFAULT now()
         );
     """),
+    (4, "phase3: parties, party_aliases, party_history, party_match_proposals, merge_log", """
+        CREATE TABLE parties (
+            party_id        VARCHAR PRIMARY KEY,
+            canonical_name  VARCHAR NOT NULL,
+            party_type      VARCHAR NOT NULL,    -- investor_fund / fund_manager / broker_dealer / law_firm / auditor /
+                                                 -- spac_sponsor / fpa_provider / other
+            parent_party_id VARCHAR,             -- vehicle -> manager rollup
+            notes           VARCHAR,
+            created_at      TIMESTAMP DEFAULT now()
+        );
+        CREATE TABLE party_aliases (
+            alias_norm  VARCHAR PRIMARY KEY,     -- normalized alias (entities/resolve.normalize)
+            alias       VARCHAR NOT NULL,        -- as first seen
+            party_id    VARCHAR NOT NULL,
+            verified    BOOLEAN DEFAULT false,   -- true once seen naming this party in a filing
+            source      VARCHAR,                 -- accession or 'seed:SPEC §8'
+            added_by    VARCHAR,
+            added_at    TIMESTAMP DEFAULT now()
+        );
+        CREATE TABLE party_history (
+            party_id           VARCHAR NOT NULL,
+            name               VARCHAR NOT NULL, -- name in use during [valid_from, valid_to)
+            valid_from         DATE,
+            valid_to           DATE,
+            successor_party_id VARCHAR,          -- credit rolls up to the successor (SPEC §8)
+            event              VARCHAR,          -- merger / rebrand / acquisition
+            source             VARCHAR,
+            PRIMARY KEY (party_id, name)
+        );
+        CREATE TABLE party_match_proposals (
+            raw_name     VARCHAR NOT NULL,
+            party_id     VARCHAR NOT NULL,
+            score        DOUBLE,
+            method       VARCHAR,                -- fuzzy / llm
+            status       VARCHAR DEFAULT 'open', -- open / accepted / rejected
+            context      VARCHAR,                -- accession where the raw name appeared
+            created_at   TIMESTAMP DEFAULT now(),
+            PRIMARY KEY (raw_name, party_id)
+        );
+        CREATE TABLE merge_log (
+            log_id      VARCHAR PRIMARY KEY,
+            action      VARCHAR NOT NULL,        -- add_alias / merge_parties / set_parent / reject_proposal
+            from_ref    VARCHAR,
+            to_party_id VARCHAR,
+            score       DOUBLE,
+            method      VARCHAR,
+            decided_by  VARCHAR NOT NULL,
+            note        VARCHAR,
+            decided_at  TIMESTAMP DEFAULT now()
+        );
+    """),
 ]
 
 
