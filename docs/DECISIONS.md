@@ -3,7 +3,31 @@
 Every change to `docs/SPEC.md`, and every methodology or engineering decision the spec leaves open, is
 recorded here with its date and reason. Newest first.
 
+## 2026-12-02: continued-listing rule table (`reference/listing_rules.json`)
+
+- **D-021 Sources for Nasdaq thresholds.** The Nasdaq rulebook (`listingcenter.nasdaq.com/rulebook/...`,
+  its `/assets/rulebook/` filings and `RulebookSearch.aspx`) returns 403 to our declared client, and
+  sec.gov is off limits until the SEC User-Agent is supplied. Nasdaq rows therefore cite, in order of
+  preference: SEC orders and Nasdaq notices in the Federal Register (full text from govinfo.gov, since
+  federalregister.gov blocks automated full-text requests outside its API), Nasdaq Listing Center FAQs, and the Nasdaq
+  Continued Listing Guide (Aug. 2026). Every such row says in `notes` that it is not verbatim current
+  rulebook text. NYSE and NYSE American rows quote the srorules.com rulebooks verbatim. Replace the
+  Nasdaq quotes with rulebook text once a manual capture or an SEC Exhibit 5 can be used.
+- **D-022 Operator convention.** In `listing_rules.json`, `metric operator threshold` describes the
+  deficiency condition (e.g. closing bid `<` 1.00), not the requirement. A rule whose test is a lookback
+  window, a binary event or Exchange judgment has `threshold: null` and says why in `notes`.
+
 ## 2026-12-02: build decisions while Phase 1 waits on the SEC User-Agent
+
+- **D-021 SPEC §12.3 baseline vs verified status.** The baseline stays in SPEC.md as written; the
+  verified status of each item lives in `reference/reg_items_*.json` (primary-source quotes, a verdict
+  on each baseline claim, `last_verified_at`). Where they differ, the reference file wins. Corrections
+  found on 2026-12-02: the 250:1 reverse-split limit and the ≤ $0.10 trigger date from
+  SR-NASDAQ-2020-001 (not 2025) and the trigger counts trading days; MEMX's overnight session was an
+  immediately effective filing; the EGC/filer-status proposal is dated May 19, 2026 (not May 5); TXSE
+  primary listings are already live (first transfer Oct 8, 2026); DTC's tokenization service has been
+  live since Oct 28, 2026. New item not in the baseline: the SEC's Sept 17, 2026 exemptive order on
+  trading tokenized NMS stocks. Dates a source does not state are left null, never computed.
 
 - **D-016 ELOCs in overall league tables.** SPEC §3.4 says ELOC commitments are never added to PIPE
   gross proceeds. Overall investor and agent tables therefore count an ELOC as a deal with $0, and ELOC

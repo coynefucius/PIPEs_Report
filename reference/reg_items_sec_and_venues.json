@@ -1,0 +1,1286 @@
+[
+  {
+    "item_id": "sec-registered-offering-reform",
+    "body": "SEC",
+    "title": "Registered Offering Reform (Form S-3 / shelf eligibility expansion)",
+    "file_numbers": [
+      "S7-2026-17",
+      "Release No. 33-11418",
+      "Release No. 34-105513",
+      "Release No. IC-36160",
+      "RIN 3235-AN41"
+    ],
+    "status": "proposed",
+    "dates": {
+      "filed": "2026-05-19",
+      "fr_publication": "2026-05-26",
+      "comment_deadline": "2026-07-27",
+      "approval": null,
+      "effective": null,
+      "compliance": null
+    },
+    "substance": "The Commission proposed letting any issuer that is current and timely in its Exchange Act reporting use Form S-3 for primary and secondary offerings, removing the one-year seasoning requirement and every General Instruction I.B transaction test, including the $75 million public float threshold and the I.B.6 one-third-of-float cap on smaller issuers. A new prohibition would bar 'BSP issuers' (blank check, shell and penny stock issuers, with a three-year lookback that excepts former SPACs) and certain ineligible issuers. The package also extends WKSI-type benefits (automatic shelf, pay-as-you-go fees) to S-3 eligible exchange-listed issuers, widens incorporation by reference on Form S-1 and would preempt state registration for all registered offerings.",
+    "pipe_impact": "If adopted, small-cap listed issuers now confined to PIPEs, ELOC resale registrations or baby-shelf-capped ATMs and registered directs could raise unlimited amounts off a shelf, shifting deal mix toward ATMs and registered directs. How much of the sub-$5 universe gains access depends on how many issuers fall in the 'offering of penny stock' exclusion.",
+    "impact_tags": [
+      "registration/shelf access",
+      "deal structure",
+      "investor eligibility"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/05/26/2026-10373/registered-offering-reform",
+        "title": "Registered Offering Reform, Proposed Rule, 91 FR 31022",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-26",
+        "supporting_quote": "With respect to the transaction requirements, the proposed amendments would eliminate those requirements, including the requirement in General Instruction I.B.1 that the issuer have a public float of $75 million or more"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10373.htm",
+        "title": "Registered Offering Reform (govinfo text), section II.A.2.b.ii",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-26",
+        "supporting_quote": "we also propose to eliminate the other transaction requirements in General Instructions I.B.2 through 6."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10373.htm",
+        "title": "Registered Offering Reform (govinfo text), section II.A.2.a.v, note 180",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-26",
+        "supporting_quote": "The acronym \"BSP\" in this context is intended to refer to \"blank check companies,\" \"shell companies,\" and \"penny stock issuers.\""
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10373.htm",
+        "title": "Registered Offering Reform (govinfo text), overview",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-26",
+        "supporting_quote": "we are proposing to revise Form S-3's eligibility requirements to allow a broader range of issuers to conduct offerings using the form"
+      },
+      {
+        "url": "https://www.federalregister.gov/api/v1/documents/2026-10373.json",
+        "title": "Federal Register API record 2026-10373 (dates field)",
+        "publisher": "Federal Register",
+        "date": "2026-05-26",
+        "supporting_quote": "Comments should be received on or before July 27, 2026."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10373.htm",
+        "title": "Registered Offering Reform (govinfo text), signature block",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-26",
+        "supporting_quote": "By the Commission. Dated: May 19, 2026."
+      }
+    ],
+    "secondary_sources": [
+      {
+        "url": "https://www.goodwinlaw.com/en/insights/publications/2026/05/alerts-practices-pca-sec-proposes-significant-changes-to-registered-offering-framework",
+        "title": "Goodwin: SEC Proposes Significant Changes to the Registered Offering Framework"
+      },
+      {
+        "url": "https://corpgov.law.harvard.edu/2026/06/03/the-secs-proposal-on-registered-offering-reform/",
+        "title": "Harvard Law School Forum: The SEC's Proposal on Registered Offering Reform"
+      }
+    ],
+    "seed_baseline_check": [
+      {
+        "claim": "Proposed May 19, 2026",
+        "verdict": "confirmed",
+        "evidence": "Release signed 'Dated: May 19, 2026'; published at 91 FR 31022 on May 26, 2026."
+      },
+      {
+        "claim": "Comments closed July 27, 2026",
+        "verdict": "confirmed",
+        "evidence": "FR DATES: comments on or before July 27, 2026."
+      },
+      {
+        "claim": "Drops S-3 seasoning and transaction requirements, including the $75mm public float test",
+        "verdict": "confirmed",
+        "evidence": "Release would eliminate the One-Year Seasoning registrant requirement and all I.B transaction requirements including I.B.1's $75 million float test."
+      },
+      {
+        "claim": "Drops baby-shelf limits (General Instruction I.B.6)",
+        "verdict": "confirmed",
+        "evidence": "Release proposes to eliminate General Instructions I.B.2 through 6, which includes the I.B.6 one-third cap."
+      },
+      {
+        "claim": "Penny-stock, shell and blank-check issuers would remain ineligible",
+        "verdict": "confirmed",
+        "evidence": "Proposed General Instruction I.A.2 bars 'BSP issuers' (blank check companies, shell companies, issuers in an offering of penny stock; three-year lookback; former SPACs excepted). Nuance: the release describes this as two new registrant requirements, not a carry-over of an existing S-3 bar, so 'remain' is loose wording."
+      },
+      {
+        "claim": "Expands ATM and shelf access",
+        "verdict": "confirmed",
+        "evidence": "Overview says the S-3 changes cover delayed primary (shelf) offerings and at-the-market primary offerings."
+      },
+      {
+        "claim": "Release number, file number and adoption status",
+        "verdict": "confirmed",
+        "evidence": "Release Nos. 33-11418/34-105513/IC-36160, File No. S7-2026-17. Federal Register API shows no SEC final rule under this title or file number through 2026-12-01; status remains proposed."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "Adoption check relied on the Federal Register (no final rule published through 2026-12-01) and web search; sec.gov press releases and the open-meeting calendar were not checked (sec.gov off-limits in this environment).",
+      "Model: share of current PIPE/ELOC issuers that would become S-3 eligible, net of the BSP-issuer exclusion and the current/timely reporting requirement (SPEC 12.3).",
+      "How many exchange-listed sub-$5 issuers would count as issuers 'in an offering of penny stock' depends on the Rule 3a51-1 exclusions tied to exchange listing standards (referenced in the 2026 NYSE American and Nasdaq price-rule filings); not analyzed here."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "sec-semiannual-reporting-form-10s",
+    "body": "SEC",
+    "title": "Semiannual Reporting (optional Form 10-S in lieu of Form 10-Q)",
+    "file_numbers": [
+      "S7-2026-15",
+      "Release No. 33-11414",
+      "Release No. 34-105368",
+      "Release No. 39-2563",
+      "Release No. IC-36140",
+      "RIN 3235-AN58"
+    ],
+    "status": "proposed",
+    "dates": {
+      "filed": "2026-05-05",
+      "fr_publication": "2026-05-07",
+      "comment_deadline": "2026-07-06",
+      "approval": null,
+      "effective": null,
+      "compliance": null
+    },
+    "substance": "The proposal would let any Exchange Act reporting company that now files Form 10-Q elect instead to file one semiannual report on a new Form 10-S each fiscal year, with quarterly reporting remaining the default for companies that do not opt in. Regulation S-X would be amended to accommodate semiannual interim financial statements and to simplify the financial-statement age rules for registration statements.",
+    "pipe_impact": "Issuers that opt in would have staler interim financials in diligence packages and registration statements, and ELOC/ATM utilization disclosed in periodic reports would surface only twice a year, lengthening the data lag for deal tracking (SPEC 3.3).",
+    "impact_tags": [
+      "disclosure cadence",
+      "registration/shelf access"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/05/07/2026-09095/semiannual-reporting",
+        "title": "Semiannual Reporting, Proposed Rule, 91 FR 24968",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-07",
+        "supporting_quote": "is proposing amendments to allow companies to file semiannual reports on new Form 10-S in lieu of quarterly reports on Form 10-Q to meet their interim reporting obligations"
+      },
+      {
+        "url": "https://www.federalregister.gov/api/v1/documents/2026-09095.json",
+        "title": "Federal Register API record 2026-09095 (dates field)",
+        "publisher": "Federal Register",
+        "date": "2026-05-07",
+        "supporting_quote": "Comments should be received on or before July 6, 2026."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-07/html/2026-09095.htm",
+        "title": "Semiannual Reporting (govinfo text), signature block",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-07",
+        "supporting_quote": "By the Commission. Dated: May 5, 2026."
+      }
+    ],
+    "secondary_sources": [
+      {
+        "url": "https://foleyhoag.com/news-and-insights/blogs/public-companies-and-the-law/2026/may/sec-proposes-optional-semiannual-reporting-on-new-form-10-s/",
+        "title": "Foley Hoag: SEC Proposes Optional Semiannual Reporting on New Form 10-S"
+      },
+      {
+        "url": "https://www.troutman.com/insights/sec-proposes-optional-semiannual-reporting-on-form-10-s-for-public-companies/",
+        "title": "Troutman: SEC Proposes Optional Semiannual Reporting on Form 10-S"
+      }
+    ],
+    "seed_baseline_check": [
+      {
+        "claim": "Proposed May 5, 2026",
+        "verdict": "confirmed",
+        "evidence": "Release 33-11414 'Dated: May 5, 2026'; FR publication May 7, 2026 (91 FR 24968)."
+      },
+      {
+        "claim": "Proposed together with a companion EGC / filer-status proposal",
+        "verdict": "contradicted",
+        "evidence": "The EGC/filer-status proposal (Release 33-11419, File S7-2026-18) is dated May 19, 2026, the same day as Registered Offering Reform, two weeks after the semiannual release; it cross-references the semiannual proposal but was not issued with it."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "No final rule in the Federal Register through 2026-12-01 and no adoption found by web search; sec.gov not checked.",
+      "Federal Register lists no comment-period reopening for S7-2026-15."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "sec-egc-filer-status-simplification",
+    "body": "SEC",
+    "title": "Enhancement of Emerging Growth Company Accommodations and Simplification of Filer Status for Reporting Companies",
+    "file_numbers": [
+      "S7-2026-18",
+      "Release No. 33-11419",
+      "Release No. 34-105515",
+      "RIN 3235-AN40"
+    ],
+    "status": "proposed",
+    "dates": {
+      "filed": "2026-05-19",
+      "fr_publication": "2026-05-21",
+      "comment_deadline": "2026-07-20",
+      "approval": null,
+      "effective": null,
+      "compliance": null
+    },
+    "substance": "Companion proposal that would collapse filer statuses into large accelerated filers and non-accelerated filers, raise the large-accelerated-filer threshold from $700 million to $2 billion of public float with a 60-month seasoning test, and give all non-accelerated filers the scaled disclosure now available to SRCs and EGCs (including no ICFR auditor attestation). It would also create a 'smallest non-accelerated filer' tier (total assets of $35 million or less) with extended 10-K and 10-Q deadlines.",
+    "pipe_impact": "Most PIPE/ELOC issuers would fall in the non-accelerated tier, so scaled disclosure becomes universal for them, and the smallest issuers would file periodic reports later, adding lag to the financial data that investors and our extraction rely on.",
+    "impact_tags": [
+      "disclosure cadence"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/05/21/2026-10222/enhancement-of-emerging-growth-company-accommodations-and-simplification-of-filer-status-for",
+        "title": "Enhancement of EGC Accommodations and Simplification of Filer Status, Proposed Rule, 91 FR 30086",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-21",
+        "supporting_quote": "The Commission also proposes to extend the deadlines to file periodic reports for the smallest non-accelerated filers, as measured by total assets."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-21/html/2026-10222.htm",
+        "title": "EGC / Filer Status proposal (govinfo text), section I",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-21",
+        "supporting_quote": "Raise the threshold for becoming an LAF from the current $700 million to $2 billion in public float"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-21/html/2026-10222.htm",
+        "title": "EGC / Filer Status proposal (govinfo text), signature block",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-21",
+        "supporting_quote": "By the Commission. Dated: May 19, 2026."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-21/html/2026-10222.htm",
+        "title": "EGC / Filer Status proposal (govinfo text), cross-reference to semiannual release",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-21",
+        "supporting_quote": "See Semiannual Reporting, Release No. 33-11414 (May 5, 2026) [91 FR 24968 (May 7, 2026)]"
+      },
+      {
+        "url": "https://www.federalregister.gov/api/v1/documents/2026-10222.json",
+        "title": "Federal Register API record 2026-10222 (dates field)",
+        "publisher": "Federal Register",
+        "date": "2026-05-21",
+        "supporting_quote": "Comments should be received on or before July 20, 2026."
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "A companion EGC / filer-status proposal exists",
+        "verdict": "confirmed",
+        "evidence": "Release 33-11419, File No. S7-2026-18, published 91 FR 30086 (May 21, 2026)."
+      },
+      {
+        "claim": "It was proposed on May 5, 2026 together with semiannual reporting",
+        "verdict": "contradicted",
+        "evidence": "Signed 'Dated: May 19, 2026', the same day as Registered Offering Reform (Release 33-11418)."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "No final rule in the Federal Register through 2026-12-01; sec.gov not checked."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nasdaq-spac-initial-listing-2026",
+    "body": "Nasdaq",
+    "title": "Increased initial listing requirements for Acquisition Companies (SPACs), Rules 5405 and 5505",
+    "file_numbers": [
+      "SR-NASDAQ-2026-033",
+      "Release No. 34-105291"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": "2026-04-15",
+      "fr_publication": "2026-04-27",
+      "comment_deadline": "2026-05-18",
+      "approval": null,
+      "effective": "2026-05-15",
+      "compliance": null
+    },
+    "substance": "Nasdaq raised the bar for SPAC IPO listings: on the Global Market the Market Value of Listed Securities test for Acquisition Companies rises to $100 million, and on the Capital Market SPACs must list under a new Rule 5505(b)(4) requiring $75 million MVLS, $20 million of unrestricted publicly held shares (from offering proceeds for IPOs), four market makers and 400 public holders. The filing was immediately effective and became operative for SPAC listings 30 days after it was filed.",
+    "pipe_impact": "Fewer and larger SPACs can list, shrinking the pipeline of de-SPAC transactions that typically carry PIPEs, forward purchase agreements and post-closing ELOCs.",
+    "impact_tags": [
+      "deal structure",
+      "investor eligibility"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/04/27/2026-08112/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
+        "title": "Nasdaq: Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Modify Certain Initial Listing Requirements for Acquisition Companies, 91 FR 22558",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-04-27",
+        "supporting_quote": "The proposed rule change is immediately effective and will be operative for the listing of Acquisition Companies in 30 days."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-27/html/2026-08112.htm",
+        "title": "SR-NASDAQ-2026-033 notice (govinfo text), filing date",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-04-27",
+        "supporting_quote": "notice is hereby given that on April 15, 2026, The Nasdaq Stock Market LLC"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-27/html/2026-08112.htm",
+        "title": "SR-NASDAQ-2026-033 notice (govinfo text), Global Market change",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-04-27",
+        "supporting_quote": "Nasdaq proposes to modify Listing Rule 5405(b)(3)(A) to increase the minimum Market Value of Listed Securities that an Acquisition Company must have to at least $100 million"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-27/html/2026-08112.htm",
+        "title": "SR-NASDAQ-2026-033 notice (govinfo text), Capital Market Rule 5505(b)(4)",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-04-27",
+        "supporting_quote": "Market Value of Unrestricted Publicly Held Shares of at least $20 million"
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "Nasdaq SPAC initial-listing standards effective May 15, 2026",
+        "verdict": "confirmed",
+        "evidence": "Filed April 15, 2026; immediately effective; operative for Acquisition Company listings 30 days after filing, i.e., May 15, 2026 (date derived from the filing date; SPACs listing within the 30 days could use prior rules)."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "Related but separate: SR-NASDAQ-2025-066 (de-SPAC initial listing changes for formerly listed SPACs) was approved December 8, 2025 (90 FR 57510); not re-verified in detail here.",
+      "Nasdaq's Listing Center returned HTTP 403, so Nasdaq's own operative-date notice could not be checked; May 15 is computed from the filing."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nasdaq-china-based-issuer-initial-listing",
+    "body": "Nasdaq",
+    "title": "Additional initial listing criteria for companies primarily operating in China (Rule 5210(l))",
+    "file_numbers": [
+      "SR-NASDAQ-2025-069",
+      "Release No. 34-105494",
+      "Release No. 34-103979",
+      "Release No. 34-104456"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": "2025-09-04",
+      "fr_publication": "2025-09-19",
+      "comment_deadline": "2026-06-09",
+      "approval": "2026-05-14",
+      "effective": null,
+      "compliance": null
+    },
+    "substance": "New Rule 5210(l) requires a China-, Hong Kong- or Macau-based company listing through an IPO to sell at least $25 million in a firm commitment offering in the U.S. to Public Holders, and requires $25 million of unrestricted publicly held shares after a business combination with such a company or on an OTC uplisting or exchange transfer (which also needs a one-year trading history). Amendment No. 3 bars China-based direct listings from the Global Market. The Division of Trading and Markets approved it under delegated authority on May 14, 2026, with a 30-day implementation delay.",
+    "pipe_impact": "Ends best-efforts and sub-$25 million IPO and uplisting routes for China-based small caps, a population that has been active in small PIPEs and registered directs, and raises the bar for de-SPACs with China-based targets.",
+    "impact_tags": [
+      "deal structure",
+      "investor eligibility"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/05/19/2026-09966/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-of-amendment-no-3-and",
+        "title": "Nasdaq: Notice of Filing of Amendment No. 3 and Order Granting Accelerated Approval, Additional Initial Listing Criteria for Companies Primarily Operating in China, 91 FR 29183",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-19",
+        "supporting_quote": "require (i) a China-based company conducting an IPO to offer a minimum amount of securities in the U.S. to Public Holders in a Firm Commitment Offering that will result in gross proceeds to the company of at least $25 million"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-19/html/2026-09966.htm",
+        "title": "SR-NASDAQ-2025-069 approval order (govinfo text), order date",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-19",
+        "supporting_quote": "Adopt Additional Initial Listing Criteria for Companies Primarily Operating in China May 14, 2026."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-19/html/2026-09966.htm",
+        "title": "SR-NASDAQ-2025-069 approval order (govinfo text), implementation timeline",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-19",
+        "supporting_quote": "Nasdaq is proposing a delay of 30 days after Commission approval before the changes become effective."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-19/html/2026-09966.htm",
+        "title": "SR-NASDAQ-2025-069 approval order (govinfo text), conclusion",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-19",
+        "supporting_quote": "that the proposed rule change (SR-NASDAQ-2025-069), as modified by Amendment No. 3 be, and hereby is, approved on an accelerated basis."
+      }
+    ],
+    "secondary_sources": [
+      {
+        "url": "https://www.morganlewis.com/pubs/2025/09/nasdaq-proposes-changes-to-initial-and-continued-listing-standards",
+        "title": "Morgan Lewis: Nasdaq Proposes Changes to Initial and Continued Listing Standards (Sept. 2025, proposal stage)"
+      }
+    ],
+    "seed_baseline_check": [
+      {
+        "claim": "$25mm minimum raised from U.S. Public Holders in a firm-commitment offering",
+        "verdict": "confirmed",
+        "evidence": "Approval order describes the IPO requirement exactly so; $25mm MVUPHS also applies to business combinations, OTC uplistings and transfers."
+      },
+      {
+        "claim": "Effective June 14, 2026",
+        "verdict": "contradicted",
+        "evidence": "Approved May 14, 2026; rules apply to companies listing on or after 30 days from approval, which is June 13, 2026 by calendar count (the same count gives the confirmed May 15 SPAC date). No primary source found stating June 14; one-day discrepancy, derived date."
+      }
+    ],
+    "verification": "partially_verified",
+    "open_questions": [
+      "Effective date not stated as a calendar date in any source found: the order makes the rule operative 30 days after the May 14, 2026 approval (June 13 by count; the spec baseline says June 14). Left null until a source states it.",
+      "Exact operative date not stated as a calendar date in the order; Nasdaq Listing Center (HTTP 403) could not be checked to confirm June 13 vs June 14.",
+      "Approved by delegated authority; no Federal Register notice of a petition for review or stay was found (contrast SR-NASDAQ-2026-004), but sec.gov was not checked.",
+      "Nasdaq Texas proposes an equivalent Rule 5210(l) as part of its move to primary listings (SR-NasdaqTX-2026-046, operative expected Q2 2027)."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nyseamer-initial-listing-standards-2026",
+    "body": "NYSE American",
+    "title": "Amendments to initial listing standards, Sections 101 and 102 of the NYSE American Company Guide",
+    "file_numbers": [
+      "SR-NYSEAMER-2026-02",
+      "Release No. 34-105105",
+      "Release No. 34-104760"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": "2026-01-29",
+      "fr_publication": "2026-02-04",
+      "comment_deadline": "2026-04-22",
+      "approval": "2026-03-27",
+      "effective": "2026-03-27",
+      "compliance": null
+    },
+    "substance": "NYSE American now requires a $4.00 stock price under every initial listing standard (previously $2 or $3) and measures the public-float tests on unrestricted publicly held shares only. Any company listing with an IPO or other underwritten public offering must have at least $15 million of unrestricted publicly held shares sold in the offering itself (Standard 4 needs $20 million), and already-traded companies relying on the market-capitalization standards (3 and 4) must meet them and the $4 price for 90 consecutive trading days before applying.",
+    "pipe_impact": "Closes the cheapest exchange route for OTC uplistings and micro-cap IPOs, so fewer sub-$4 issuers reach an exchange; shares acquired in unregistered offerings such as private placements, while still restricted, no longer count toward the float tests.",
+    "impact_tags": [
+      "investor eligibility",
+      "deal structure",
+      "delisting risk"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/04/01/2026-06251/self-regulatory-organizations-nyse-american-llc-notice-of-filing-of-amendment-no-1-and-order",
+        "title": "NYSE American: Notice of Filing of Amendment No. 1 and Order Granting Accelerated Approval, Initial Listing Standards, 91 FR 16262",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-04-01",
+        "supporting_quote": "companies seeking to list under any of the Initial Listing Standards will be required to have a stock price of $4.00 per share"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06251.htm",
+        "title": "SR-NYSEAMER-2026-02 approval order (govinfo text), underwritten offering requirement",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-04-01",
+        "supporting_quote": "must have a market value of Unrestricted Publicly-Held Shares of at least $15,000,000. This requirement must be satisfied from the offering proceeds."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06251.htm",
+        "title": "SR-NYSEAMER-2026-02 approval order (govinfo text), order date",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-04-01",
+        "supporting_quote": "Sections 101 and 102 of the NYSE American Company Guide March 27, 2026."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06251.htm",
+        "title": "SR-NYSEAMER-2026-02 approval order (govinfo text), conclusion",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-04-01",
+        "supporting_quote": "that the proposed rule change (SR-NYSEAMER-2026-02), as modified by Amendment No. 1, be and hereby is approved on an accelerated basis."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/10/13/2026-20808/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
+        "title": "Nasdaq SR-NASDAQ-2026-082: Notice of Filing and Immediate Effectiveness To Amend Listing Rule 5505, 91 FR 65017",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-10-13",
+        "supporting_quote": "NYSE American recently amended its rule to remove the ability to list securities priced below $4."
+      }
+    ],
+    "secondary_sources": [
+      {
+        "url": "https://www.cozen.com/news-resources/publications/2026/nyse-american-listing-standards-update-2026-new-liquidity-ipo-and-share-price-requirements-explained",
+        "title": "Cozen O'Connor: NYSE American Listing Standards Update 2026"
+      },
+      {
+        "url": "https://www.morganlewis.com/pubs/2026/01/nyse-american-proposes-tightening-initial-listing-liquidity-standards-to-align-with-nasdaq-framework",
+        "title": "Morgan Lewis: NYSE American Proposes Tightening Initial Listing Liquidity Standards"
+      }
+    ],
+    "seed_baseline_check": [
+      {
+        "claim": "Adopted March 2026",
+        "verdict": "confirmed",
+        "evidence": "Accelerated approval order dated March 27, 2026 (Division of Trading and Markets, delegated authority); FR April 1, 2026."
+      },
+      {
+        "claim": "$4 price requirement",
+        "verdict": "confirmed",
+        "evidence": "Uniform $4.00 under all Initial Listing Standards."
+      },
+      {
+        "claim": "$15mm unrestricted MVPHS from offering proceeds",
+        "verdict": "confirmed",
+        "evidence": "Applies to companies listing with an IPO or other underwritten public offering; Standard 4 requires $20mm."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "Effective date taken as the approval date: the order sets no deferred implementation date, and Nasdaq's Sept. 30, 2026 filing describes the NYSE American change as already made. NYSE's own operative-date notice was not checked.",
+      "Follow-on: Nasdaq removed its $2/$3 alternative price for Capital Market initial listings (SR-NASDAQ-2026-082, filed Sept. 30, 2026, operative 30 days after filing, about Oct. 30, 2026); consider a separate tracker row."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "txse-launch-and-listings",
+    "body": "TXSE",
+    "title": "Texas Stock Exchange: registration, trading launch and first primary listings",
+    "file_numbers": [
+      "File No. 10-249",
+      "Release No. 34-104146",
+      "SR-TXSE-2026-040",
+      "SR-TXSE-2026-060 to -064 (Nov. 30, 2026 listing-standard proposals)"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": "2025-01-31",
+      "fr_publication": null,
+      "comment_deadline": null,
+      "approval": "2025-09-30",
+      "effective": "2026-07-06",
+      "compliance": null
+    },
+    "substance": "The SEC granted TXSE's Form 1 registration as a national securities exchange on September 30, 2025. Trading began on July 6, 2026 with a phased symbol rollout completed July 31, 2026. Primary listings began with ETF transfers on September 16, 2026, and the first corporate primary listing transfer (Texas Capital Bancshares, from Nasdaq) began trading October 8, 2026; TXSE said IPOs would follow in 2027. On November 30, 2026 TXSE filed proposals for an $8 IPO price, $40 million minimum primary proceeds, a $2 continued-listing price floor and a 50% shareholder-approval threshold for qualifying strategic acquisitions.",
+    "pipe_impact": "A third primary-listing venue with its own shareholder-approval and price rules could change which 20% and pricing constraints bind listed issuers; the pending $2 continued-listing floor and $0.25 automatic delisting would make TXSE an unlikely home for distressed PIPE issuers.",
+    "impact_tags": [
+      "shareholder approval",
+      "delisting risk",
+      "pricing mechanics"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2025/10/02/2025-19314/in-the-matter-of-the-application-of-texas-stock-exchange-llc-for-registration-as-a-national",
+        "title": "In the Matter of the Application of Texas Stock Exchange LLC for Registration as a National Securities Exchange, 90 FR 47880",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2025-10-02",
+        "supporting_quote": "In the Matter of the Application of Texas Stock Exchange LLC for Registration as a National Securities Exchange; Findings, Opinion, and Order of the Commission September 30, 2025."
+      },
+      {
+        "url": "https://gov.texas.gov/news/post/governor-abbott-marks-successful-trading-launch-of-texas-stock-exchange",
+        "title": "Governor Abbott Marks Successful Trading Launch Of Texas Stock Exchange",
+        "publisher": "Office of the Texas Governor",
+        "date": "2026-07-31",
+        "supporting_quote": "On July 6, 2026, as trading operations began, Governor Abbott welcomed the opening of the Texas Stock Exchange"
+      },
+      {
+        "url": "https://www.txse.com/press/texas-stock-exchange-celebrates-successful-launch-of-trading",
+        "title": "Texas Stock Exchange Celebrates Successful Launch of Trading",
+        "publisher": "Texas Stock Exchange",
+        "date": "2026-07-31",
+        "supporting_quote": "ETP listings are expected in late Q3, followed by corporate transfers in Q4 and IPOs in 2027."
+      },
+      {
+        "url": "https://www.txse.com/press/texas-stock-exchange-celebrates-transfer-of-texas-capital-s-txs-and-oilt-exchange-traded-funds",
+        "title": "Texas Stock Exchange Celebrates Transfer of Texas Capital's TXS and OILT Exchange-Traded Funds",
+        "publisher": "Texas Stock Exchange",
+        "date": "2026-09-16",
+        "supporting_quote": "TXS and OILT are TXSE's first primary listings, having officially transferred from the New York Stock Exchange (NYSE Arca) and commenced trading on TXSE today."
+      },
+      {
+        "url": "https://www.txse.com/press/texas-stock-exchange-celebrates-transfer-of-texas-capital-s-primary-listing",
+        "title": "Texas Stock Exchange Celebrates Transfer of Texas Capital's Primary Listing",
+        "publisher": "Texas Stock Exchange",
+        "date": "2026-11-09",
+        "supporting_quote": "Texas Capital began trading on TXSE on October 8, 2026, after moving its common stock and Series B preferred stock from Nasdaq."
+      },
+      {
+        "url": "https://www.txse.com/press/texas-stock-exchange-files-proposed-rules-to-raise-ipo-standards-and-reduce-friction-for-public-companies",
+        "title": "Texas Stock Exchange Files Proposed Rules to Raise IPO Standards and Reduce Friction for Public Companies",
+        "publisher": "Texas Stock Exchange",
+        "date": "2026-11-30",
+        "supporting_quote": "Raise the share-issuance limit from 20% to 50% of pre-transaction shares outstanding without shareholder approval, subject to investor protections."
+      }
+    ],
+    "secondary_sources": [
+      {
+        "url": "https://www.venable.com/insights/publications/2026/07/texas-stock-exchange-opens-for-trading",
+        "title": "Venable: Texas Stock Exchange Opens for Trading"
+      },
+      {
+        "url": "https://www.texastribune.org/2026/07/03/texas-stock-exchange-launch-trading/",
+        "title": "Texas Tribune: Texas Stock Exchange trading launch"
+      }
+    ],
+    "seed_baseline_check": [
+      {
+        "claim": "TXSE began trading in July 2026",
+        "verdict": "confirmed",
+        "evidence": "Trading operations began July 6, 2026; phased rollout of all NMS symbols completed July 31, 2026."
+      },
+      {
+        "claim": "Primary listings targeted from October 2026",
+        "verdict": "contradicted",
+        "evidence": "Out of date: primary listings are live. First primary listings were ETF transfers on Sept. 16, 2026 (earlier than October); first corporate transfer (Texas Capital) began trading Oct. 8, 2026; IPOs expected in 2027."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "Trading start date rests on the Texas Governor's statement; TXSE's own July 2026 launch-day release was not located. Some press reports put live (non-test) trading on July 10, 2026.",
+      "The five Nov. 30, 2026 TXSE listing-standard filings (SR-TXSE-2026-060 to -064 per the TXSE rule-filings page) are pending; check Federal Register notices and SEC action, especially SR-TXSE-2026-062 (Rule 16.412 shareholder approval)."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nasdaq-texas-dual-listing",
+    "body": "Nasdaq Texas",
+    "title": "Nasdaq Texas (formerly Nasdaq BX) listing standards: dual listings now, primary listing venue planned",
+    "file_numbers": [
+      "SR-BX-2026-004",
+      "Release No. 34-104907",
+      "SR-NasdaqTX-2026-010",
+      "SR-NasdaqTX-2026-046",
+      "Release No. 34-106520"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": "2026-01-21",
+      "fr_publication": "2026-02-02",
+      "comment_deadline": "2026-03-25",
+      "approval": "2026-02-27",
+      "effective": "2026-02-27",
+      "compliance": null
+    },
+    "substance": "Nasdaq BX reorganized as a Texas LLC renamed Nasdaq Texas and replaced its listing rules with a single tier modeled on the Nasdaq Global Market; new IM-5220-1 requires every Nasdaq Texas listing to be listed on another national securities exchange, so it is a dual-listing venue for now. Dual-listing entry and annual fees are waived through December 31, 2026. A September 2026 filing would remove the dual-listing requirement and add Nasdaq's China, IM-5101-4 and direct-listing rules, operative on a Nasdaq.com announcement expected in Q2 2027.",
+    "pipe_impact": "As a dual-listing venue with standards modeled on the Nasdaq Global Market, Nasdaq Texas offers no lighter regime today; it matters for PIPE issuers mainly once it becomes a primary venue (expected Q2 2027) with rules aligned to Nasdaq's.",
+    "impact_tags": [
+      "shareholder approval",
+      "delisting risk"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/03/04/2026-04224/self-regulatory-organizations-nasdaq-bx-inc-notice-of-filing-of-amendment-nos-1-and-2-and-order",
+        "title": "Nasdaq BX: Order Granting Accelerated Approval To Remove Existing Listing Rules and Establish New Listing Standards, 91 FR 10657",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-03-04",
+        "supporting_quote": "The Exchange proposes to establish Rule IM-5220-1, which provides that all companies listing on Nasdaq Texas must be listed on another national securities exchange."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-04/html/2026-04224.htm",
+        "title": "SR-BX-2026-004 approval order (govinfo text), reorganization",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-03-04",
+        "supporting_quote": "Nasdaq BX, Inc. was recently reorganized into a limited liability corporation that is operated under and governed by Texas state laws and renamed as Nasdaq Texas, LLC"
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20193/self-regulatory-organizations-nasdaq-texas-llc-notice-of-filing-and-immediate-effectiveness-of",
+        "title": "Nasdaq Texas: Notice of Filing and Immediate Effectiveness To Modify the Rule 5000 Series to Transition to a Primary Listing Venue, 91 FR 62781",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-10-02",
+        "supporting_quote": "While these amendments are effective upon filing, the proposal will become operative upon an announcement published on the Nasdaq.com website, which is expected in the second quarter of 2027."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/03/30/2026-06045/self-regulatory-organizations-nasdaq-texas-llc-notice-of-filing-and-immediate-effectiveness-of",
+        "title": "Nasdaq Texas: Notice of Filing and Immediate Effectiveness To Establish Dual Listing Fees, 91 FR 15681",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-03-30",
+        "supporting_quote": "The Exchange proposes to waive this fee for any company listing on or before December 31, 2026."
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "Nasdaq Texas offers dual listings",
+        "verdict": "confirmed",
+        "evidence": "IM-5220-1 (approved Feb. 27, 2026) requires Nasdaq Texas listings to be listed on another exchange; dual-listing fee schedule filed March 23, 2026."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "Effective date taken as the Feb. 27, 2026 approval date (no deferral stated); the number of companies actually dual-listed on Nasdaq Texas was not verified (Nasdaq Listing Center returned HTTP 403).",
+      "Watch for the Nasdaq.com announcement making SR-NasdaqTX-2026-046 operative (expected Q2 2027) and the separate primary-listing fee filing."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nyse-texas-listings",
+    "body": "NYSE Texas",
+    "title": "NYSE Texas (formerly NYSE Chicago): dual-listing program and amended listing standards for new listings",
+    "file_numbers": [
+      "SR-NYSECHX-2025-01",
+      "Release No. 34-102507",
+      "SR-NYSETEX-2026-26",
+      "Release No. 34-105819",
+      "SR-NYSETEX-2026-39"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": "2026-06-23",
+      "fr_publication": "2026-07-06",
+      "comment_deadline": "2026-07-27",
+      "approval": null,
+      "effective": "2026-07-23",
+      "compliance": null
+    },
+    "substance": "NYSE Chicago reincorporated in Texas and was renamed NYSE Texas in 2025, and it runs a dual-listing program for securities with a primary listing on NYSE, NYSE American or Nasdaq. In June 2026 it moved to a single listing tier with quantitative standards substantively identical to NYSE American's, stating the aim of facilitating new listings, and in November 2026 it adopted Rule 8a for listing acquisition companies.",
+    "pipe_impact": "For dual listings NYSE Texas relies on the primary exchange's listing standards; if it wins primary listings, its NYSE American-style standards would carry similar price and float hurdles for small-cap issuers.",
+    "impact_tags": [
+      "delisting risk",
+      "investor eligibility"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/07/06/2026-13525/self-regulatory-organizations-nyse-texas-inc-notice-of-filing-and-immediate-effectiveness-of",
+        "title": "NYSE Texas: Notice of Filing and Immediate Effectiveness To Amend Certain Initial and Continued Listing Standards, 91 FR 41153",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-07-06",
+        "supporting_quote": "In 2025, NYSE Chicago reincorporated in the State of Texas and was re-named NYSE Texas, Inc. In order to facilitate new listings on NYSE Texas, the Exchange proposes to amend certain of its initial and continued listing standards"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-06/html/2026-13525.htm",
+        "title": "SR-NYSETEX-2026-26 (govinfo text), dual listings",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-07-06",
+        "supporting_quote": "the Exchange has continuously maintained an active roster of dually-listed companies for several decades."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-30/html/2026-06045.htm",
+        "title": "Nasdaq Texas dual listing fee filing (govinfo text), note 7",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-03-30",
+        "supporting_quote": "NYSE Chicago was recently rebranded as NYSE Texas and instituted a dual listing program."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2025/03/06/2025-03583/self-regulatory-organizations-nyse-chicago-inc-notice-of-filing-and-immediate-effectiveness-of",
+        "title": "NYSE Chicago: Notice of Filing and Immediate Effectiveness (conversion to NYSE Texas, Inc.), 90 FR 11445",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2025-03-06",
+        "supporting_quote": "To Reflect the Conversion of the Exchange to a Texas Corporation and the Renaming of NYSE Chicago Holdings, Inc."
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "NYSE Texas offers dual listings",
+        "verdict": "confirmed",
+        "evidence": "NYSE Texas Rule 18 (retitled Dual Listings) and Nasdaq Texas's March 2026 filing both describe the NYSE Texas dual-listing program."
+      }
+    ],
+    "verification": "partially_verified",
+    "open_questions": [
+      "Whether NYSE Texas has any primary (non-dual) listings yet was not verified.",
+      "Effective date 2026-07-23 is computed as 30 days after the June 23, 2026 filing (Rule 19b-4(f)(6) operative delay); no waiver was found in the notice.",
+      "SR-NYSETEX-2026-39 (Rule 8a, acquisition companies; FR Nov. 5, 2026) was identified from its Federal Register title only; its text was not reviewed."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "dtc-tokenization-service",
+    "body": "DTCC",
+    "title": "DTC tokenization service (DTCC Tokenization Service) under SEC staff no-action letter",
+    "file_numbers": [
+      "SEC Division of Trading and Markets no-action letter to DTC dated Dec. 11, 2025"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": null,
+      "fr_publication": null,
+      "comment_deadline": null,
+      "approval": "2025-12-11",
+      "effective": "2026-10-28",
+      "compliance": null
+    },
+    "substance": "SEC staff no-action relief of December 11, 2025 lets DTC offer, for three years, a service that tokenizes DTC-custodied assets on pre-approved blockchains, limited to a defined set of liquid assets (Russell 1000 stocks, ETFs tracking major indices and Treasuries). DTCC ran limited production trades on July 15, 2026 and launched the DTCC Tokenization Service on October 28, 2026 with 20 participants signed.",
+    "pipe_impact": "Small-cap PIPE and ELOC issuers are outside the eligible asset set, so there is no direct effect on their settlement for now; it matters as the infrastructure on which exchange tokenized-trading rules depend.",
+    "impact_tags": [
+      "settlement"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.dtcc.com/press-releases/2025/paving-the-way-to-tokenized-dtc-custodied-assets",
+        "title": "DTCC Authorized to Offer New Tokenization Service, Paving the Way to Tokenized DTC-Custodied Assets",
+        "publisher": "DTCC",
+        "date": "2025-12-11",
+        "supporting_quote": "The No-Action Letter authorizes DTC to offer a tokenization service for DTC Participants and their clients on pre-approved blockchains for three years."
+      },
+      {
+        "url": "https://www.dtcc.com/press-releases/2025/paving-the-way-to-tokenized-dtc-custodied-assets",
+        "title": "DTCC Authorized to Offer New Tokenization Service (eligible assets)",
+        "publisher": "DTCC",
+        "date": "2025-12-11",
+        "supporting_quote": "The authorization applies to a defined set of highly liquid assets, including the Russell 1000, which represents the 1,000 largest publicly traded U.S. companies by market cap, as well as ETFs tracking major indices"
+      },
+      {
+        "url": "https://www.dtcc.com/press-releases/2026/dtcc-turns-tokenization-into-reality",
+        "title": "DTCC Turns Tokenization into Reality: U.S. Trades Successfully Processed Using DTC-Tokenized Assets",
+        "publisher": "DTCC",
+        "date": "2026-07-15",
+        "supporting_quote": "The tokenized trades were processed on July 15 and marked a significant milestone that sets the stage for the DTCC Tokenization Service to launch in October 2026."
+      },
+      {
+        "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+        "title": "DTCC Tokenization Service Goes Live, Marking Major Milestone in the Adoption of Digital Assets",
+        "publisher": "DTCC",
+        "date": "2026-10-28",
+        "supporting_quote": "The Depository Trust Company (DTC), a subsidiary of The Depository Trust & Clearing Corporation (DTCC), the premier post-trade market infrastructure for the global financial services industry, today launched the DTCC Tokenization Service (DTS)"
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "DTC-based tokenized-securities pilot, pending DTC infrastructure",
+        "verdict": "contradicted",
+        "evidence": "Out of date: DTC infrastructure is live. DTCC launched the DTCC Tokenization Service on Oct. 28, 2026, after limited production trades on July 15, 2026."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "The no-action letter itself is on sec.gov (off-limits here); its terms are taken from DTCC's release and the Nasdaq approval order's description.",
+      "DTCC's tokenization page cites 34 securities available to tokenize at launch; confirm whether any are small caps (none expected given the Russell 1000 limit)."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nasdaq-tokenized-securities-trading",
+    "body": "Nasdaq",
+    "title": "Trading of securities on Nasdaq in tokenized form during the DTC pilot",
+    "file_numbers": [
+      "SR-NASDAQ-2025-072",
+      "Release No. 34-105047",
+      "Release No. 34-104693"
+    ],
+    "status": "approved",
+    "dates": {
+      "filed": "2025-09-08",
+      "fr_publication": "2025-09-22",
+      "comment_deadline": null,
+      "approval": "2026-03-18",
+      "effective": null,
+      "compliance": null
+    },
+    "substance": "The Commission approved Nasdaq's rule letting DTC-pilot participants trade tokenized versions of eligible securities on the same order book, with the same priority, symbol and CUSIP as the traditional shares, clearing and settling in token form through DTC. Eligibility is limited to Russell 1000 stocks and ETFs tracking major indices. The rule takes effect only once DTC's infrastructure is in place, and Nasdaq must give members at least 30 calendar days' notice by Equity Trader Alert.",
+    "pipe_impact": "Little direct PIPE effect because small caps are ineligible; worth watching as a precedent for how 'trading day', VWAP and settlement definitions in deal documents may need to address tokenized prints.",
+    "impact_tags": [
+      "settlement",
+      "pricing mechanics"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/03/23/2026-05563/self-regulatory-organizations-the-nasdaq-stock-market-llc-order-approving-a-proposed-rule-change-as",
+        "title": "Nasdaq: Order Approving a Proposed Rule Change To Enable the Trading of Securities on the Exchange in Tokenized Form, 91 FR 13900",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-03-23",
+        "supporting_quote": "According to Nasdaq, its proposal would become effective once the requisite infrastructure and post-trade settlement services have been established by DTC."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-23/html/2026-05563.htm",
+        "title": "SR-NASDAQ-2025-072 approval order (govinfo text), notice requirement",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-03-23",
+        "supporting_quote": "Nasdaq would alert its Members in an Equity Trader Alert at least 30 calendar days before the Exchange begins trading DTC Eligible Securities in tokenized form on its market."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-23/html/2026-05563.htm",
+        "title": "SR-NASDAQ-2025-072 approval order (govinfo text), order date",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-03-23",
+        "supporting_quote": "Exchange in Tokenized Form March 18, 2026."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-23/html/2026-05563.htm",
+        "title": "SR-NASDAQ-2025-072 approval order (govinfo text), eligible securities",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-03-23",
+        "supporting_quote": "securities in the Russell 1000 Index at the time the service launches as well as any additions to the index thereafter"
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "Tokenized-securities pilot rule adopted",
+        "verdict": "confirmed",
+        "evidence": "Commission approval order dated March 18, 2026 (FR March 23, 2026)."
+      },
+      {
+        "claim": "Pending DTC infrastructure",
+        "verdict": "unverified",
+        "evidence": "DTC's service went live Oct. 28, 2026, removing the stated precondition, but no Nasdaq Equity Trader Alert or start date for tokenized trading was found."
+      }
+    ],
+    "verification": "partially_verified",
+    "open_questions": [
+      "Has Nasdaq issued the 30-day Equity Trader Alert or begun tokenized trading? Not verifiable here (nasdaqtrader.com not checked; Listing Center 403).",
+      "NYSE, NYSE Arca, NYSE American, NYSE National, NYSE Texas and 24X filed similar tokenized-trading rule changes in April-June 2026 (Federal Register titles only; not reviewed)."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "sec-transfer-agent-rules-proposal",
+    "body": "SEC",
+    "title": "Transfer Agent Rules (modernization proposal)",
+    "file_numbers": [
+      "S7-2026-30",
+      "Release No. 34-106246",
+      "RIN 3235-AL55"
+    ],
+    "status": "proposed",
+    "dates": {
+      "filed": "2026-09-01",
+      "fr_publication": "2026-09-04",
+      "comment_deadline": "2026-11-03",
+      "approval": null,
+      "effective": null,
+      "compliance": null
+    },
+    "substance": "The Commission proposed updating Forms TA-1 and TA-2, amending the transfer agent rules on registration, turnaround, recordkeeping, safeguarding and lost securityholders, rescinding Rule 17ad-4, and adding a compliance-program rule (17ad-30) and a restrictive-legend rule (17ad-31). Rule 17ad-31 would require transfer agents to act on legend instructions only from authorized issuer personnel and to have a reasonable basis to believe an unregistered transfer does not violate Section 5, with a non-exclusive safe harbor. The release frames the update partly around tokenized securities and on-chain recordkeeping.",
+    "pipe_impact": "Legend removal for PIPE shares, Rule 144 resales and conversion shares from convertible notes would face more formal transfer-agent gatekeeping, which could slow or add cost to resales by investors who flip conversion shares quickly.",
+    "impact_tags": [
+      "settlement",
+      "deal structure"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/09/04/2026-18190/transfer-agent-rules",
+        "title": "Transfer Agent Rules, Proposed Rule, 91 FR 56946",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-09-04",
+        "supporting_quote": "The proposals are designed to modernize the rules governing registered transfer agents."
+      },
+      {
+        "url": "https://www.federalregister.gov/api/v1/documents/2026-18190.json",
+        "title": "Federal Register API record 2026-18190 (dates field)",
+        "publisher": "Federal Register",
+        "date": "2026-09-04",
+        "supporting_quote": "Comments should be received on or before November 3, 2026."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-04/html/2026-18190.htm",
+        "title": "Transfer Agent Rules (govinfo text), proposed Rule 17ad-31",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-09-04",
+        "supporting_quote": "refrain from facilitating any unregistered securities transaction unless the transfer agent has a reasonable basis to believe that the transaction does not violate, or is not part of a chain of transactions that would violate, Section 5(a)"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-04/html/2026-18190.htm",
+        "title": "Transfer Agent Rules (govinfo text), introduction",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-09-04",
+        "supporting_quote": "transfer agents are increasingly operating at the frontier of rapidly developing technologies, including tokenized securities"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-04/html/2026-18190.htm",
+        "title": "Transfer Agent Rules (govinfo text), signature block",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-09-04",
+        "supporting_quote": "By the Commission. Dated: September 1, 2026."
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "SEC transfer-agent modernization proposal exists",
+        "verdict": "confirmed",
+        "evidence": "Release 34-106246, File S7-2026-30, dated Sept. 1, 2026; FR Sept. 4, 2026; comments closed Nov. 3, 2026; no final rule in FR."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "Related DTC action: SR-DTC-2026-012 (Direct Registration System modernization) approved with Partial Amendment No. 1 (FR Nov. 23, 2026); not reviewed in detail."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "sec-tokenized-nms-stock-venue-exemption",
+    "body": "SEC",
+    "title": "Temporary conditional exemptions for Tokenized Securities Venues and liquidity providers in tokenized NMS stocks",
+    "file_numbers": [
+      "File No. 4-927",
+      "Release No. 34-106402"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": null,
+      "fr_publication": "2026-09-22",
+      "comment_deadline": null,
+      "approval": "2026-09-17",
+      "effective": "2026-09-17",
+      "compliance": null
+    },
+    "substance": "Commission order (not in the seed baseline) exempting distributed-ledger 'Tokenized Securities Venues' using automated market maker liquidity pools from exchange registration, and certain liquidity providers from dealer registration, until September 17, 2031. Covered stock includes NMS stocks tokenized by the issuer or by an unaffiliated third party, in LULD Tier 1 and Tier 2 (so small caps are included), subject to volume caps. A venue must notify the issuer 30 days before trading a third-party token, and an issuer objection blocks it.",
+    "pipe_impact": "Small-cap issuers, including PIPE issuers, may see third-party tokenized versions of their stock traded unless they object within 30 days of notice, which could add trading venues whose prints matter for VWAP-based pricing terms.",
+    "impact_tags": [
+      "pricing mechanics",
+      "settlement"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19388/order-granting-temporary-conditional-exemptive-relief-pursuant-to-section-36a1-of-the-securities",
+        "title": "Order Granting Temporary Conditional Exemptive Relief ... for Tokenized NMS Stocks, and Request for Comment, 91 FR 60168",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-09-22",
+        "supporting_quote": "Set to expire five years after publication, this Order is intended as an interim, targeted measure to facilitate the trading of Tokenized NMS Stock using distributed ledger technology"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19388.htm",
+        "title": "Release 34-106402 (govinfo text), definition of Tokenized NMS Stock",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-09-22",
+        "supporting_quote": "a security tokenized by a third party that is unaffiliated with the issuer of the underlying NMS stock"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19388.htm",
+        "title": "Release 34-106402 (govinfo text), Issuer Notice",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-09-22",
+        "supporting_quote": "Trading of a Tokenized NMS Stock on the TSV may not commence until at least 30 calendar days from the date when the issuer receives the Issuer Notice."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19388.htm",
+        "title": "Release 34-106402 (govinfo text), Tier 2 scope",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-09-22",
+        "supporting_quote": "Tier 2 NMS stock under the LULD Plan is NMS stock that is not Tier 1 NMS stock and is not rights and warrants."
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [],
+    "verification": "verified",
+    "open_questions": [
+      "Not in the seed baseline; proposed as a new tracker row. The SEC Investor Advisory Committee's Dec. 3, 2026 agenda includes a panel on tokenizing public company shares and the Commission's 'Innovation Exemption' (Sunshine Act notice, FR Nov. 27, 2026); whether that phrase refers to this order is unverified.",
+      "No comment deadline is stated in the order's request for comment."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "sec-13d-13g-beneficial-ownership-2023",
+    "body": "SEC",
+    "title": "Modernization of Beneficial Ownership Reporting (Schedules 13D and 13G)",
+    "file_numbers": [
+      "S7-06-22",
+      "Release No. 33-11253",
+      "Release No. 34-98704"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": null,
+      "fr_publication": "2023-11-07",
+      "comment_deadline": null,
+      "approval": "2023-10-10",
+      "effective": "2024-02-05",
+      "compliance": "2024-09-30"
+    },
+    "substance": "Adopted in October 2023, the amendments shorten initial and amendment filing deadlines for Schedules 13D and 13G, clarify Schedule 13D disclosure of derivative positions, extend the daily filing cutoff and require structured (XML) data. The rules took effect February 5, 2024; the revised 13G deadlines applied from September 30, 2024 and structured data from December 18, 2024.",
+    "pipe_impact": "PIPE and convert investors crossing 5% (often capped by 4.99%/9.99% blockers) face faster 13D/13G deadlines, which affects timing of disclosure around closings and conversions.",
+    "impact_tags": [
+      "investor eligibility",
+      "disclosure cadence"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2023/11/07/2023-22678/modernization-of-beneficial-ownership-reporting",
+        "title": "Modernization of Beneficial Ownership Reporting, Final Rule, 88 FR 76896",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2023-11-07",
+        "supporting_quote": "The amendments generally shorten the filing deadlines for initial and amended beneficial ownership reports filed on Schedules 13D and 13G."
+      },
+      {
+        "url": "https://www.federalregister.gov/api/v1/documents/2023-22678.json",
+        "title": "Federal Register API record 2023-22678 (dates field)",
+        "publisher": "Federal Register",
+        "date": "2023-11-07",
+        "supporting_quote": "Effective dates: The amendments are effective on February 5, 2024."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2023-11-07/html/2023-22678.htm",
+        "title": "Beneficial Ownership final rule (govinfo text), section II.G Compliance Dates",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2023-11-07",
+        "supporting_quote": "compliance with the revised Schedule 13G filing deadlines under Rules 13d-1 and 13d-2 will not be required before September 30, 2024."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2023-11-07/html/2023-22678.htm",
+        "title": "Beneficial Ownership final rule (govinfo text), structured data compliance",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2023-11-07",
+        "supporting_quote": "compliance with the structured data requirement for Schedules 13D and 13G will not be required until December 18, 2024."
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "Schedule 13D/G deadline amendments adopted 2023 with later compliance dates",
+        "verdict": "confirmed",
+        "evidence": "Release 33-11253 dated Oct. 10, 2023; effective Feb. 5, 2024; 13G deadline compliance Sept. 30, 2024; structured data Dec. 18, 2024. No Federal Register rule amending these provisions found for 2025-2026."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "SEC staff interpretive changes on 13G eligibility (C&DIs) live on sec.gov and were not checked."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "sec-spac-rules-2024",
+    "body": "SEC",
+    "title": "Special Purpose Acquisition Companies, Shell Companies, and Projections",
+    "file_numbers": [
+      "S7-13-22",
+      "Release No. 33-11265",
+      "Release No. 34-99418",
+      "Release No. IC-35096"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": null,
+      "fr_publication": "2024-02-26",
+      "comment_deadline": null,
+      "approval": "2024-01-24",
+      "effective": "2024-07-01",
+      "compliance": "2024-07-01"
+    },
+    "substance": "The 2024 rules added SPAC and de-SPAC disclosure on sponsor compensation, conflicts and dilution, a minimum dissemination period, SRC re-determination after a de-SPAC, rules on the scope of the PSLRA safe harbor, and deemed a reporting shell's business combination a sale of securities to its shareholders. They took effect July 1, 2024; Item 1610 structured-data compliance followed on June 30, 2025. The 2026 Registered Offering Reform proposal would let former SPACs use Form S-3 after a de-SPAC if not a shell at filing.",
+    "pipe_impact": "Expanded dilution and sponsor-compensation disclosure covers the financing packages around de-SPACs, and post-closing ELOC resale registration on Form S-3 could become available sooner if the offering reform is adopted.",
+    "impact_tags": [
+      "deal structure",
+      "registration/shelf access"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2024/02/26/2024-01853/special-purpose-acquisition-companies-shell-companies-and-projections",
+        "title": "Special Purpose Acquisition Companies, Shell Companies, and Projections, Final Rule, 89 FR 14158",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2024-02-26",
+        "supporting_quote": "Effective date: The final rules are effective on July 1, 2024."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-02-26/html/2024-01853.htm",
+        "title": "SPAC final rule (govinfo text), DATES",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2024-02-26",
+        "supporting_quote": "The compliance date for 17 CFR 229.1610 is June 30, 2025."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-02-26/html/2024-01853.htm",
+        "title": "SPAC final rule (govinfo text), signature block",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2024-02-26",
+        "supporting_quote": "By the Commission. Dated: January 24, 2024."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10373.htm",
+        "title": "Registered Offering Reform (govinfo text), former SPACs and Form S-3",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2026-05-26",
+        "supporting_quote": "former SPACs (which initially were formed specifically for the purpose of identifying a private target and that have successfully completed a de-SPAC transaction by combining with such a target) should be eligible to use Form S-3"
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "2024 SPAC rules, Release 33-11265, effective July 1, 2024",
+        "verdict": "confirmed",
+        "evidence": "Release 33-11265 dated Jan. 24, 2024; FR Feb. 26, 2024 (89 FR 14158); effective July 1, 2024. No Federal Register rule amending or rescinding it found for 2025-2026."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "sec-t1-settlement",
+    "body": "SEC",
+    "title": "Shortening the Securities Transaction Settlement Cycle (T+1)",
+    "file_numbers": [
+      "S7-05-22",
+      "Release No. 34-96930",
+      "Release No. IA-6239"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": null,
+      "fr_publication": "2023-03-06",
+      "comment_deadline": null,
+      "approval": "2023-02-15",
+      "effective": "2023-05-05",
+      "compliance": "2024-05-28"
+    },
+    "substance": "The Commission moved the standard settlement cycle for most broker-dealer securities transactions from two business days to one (Rule 15c6-1(a)). The rule took effect May 5, 2023 and compliance began May 28, 2024, a date chosen to follow a federal holiday.",
+    "pipe_impact": "Shorter settlement compresses delivery timelines for registered directs, ATM sales and resales of PIPE or conversion shares, and raises the cost of late legend removal or DWAC delays.",
+    "impact_tags": [
+      "settlement"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2023/03/06/2023-03566/shortening-the-securities-transaction-settlement-cycle",
+        "title": "Shortening the Securities Transaction Settlement Cycle, Final Rule, 88 FR 13872",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2023-03-06",
+        "supporting_quote": "Effective date: May 5, 2023."
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2023-03-06/html/2023-03566.htm",
+        "title": "T+1 final rule (govinfo text), Part VII Compliance Dates",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2023-03-06",
+        "supporting_quote": "the Commission is adopting a compliance date of May 28, 2024, which follows a Federal holiday for which both markets and banks will be closed."
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "T+1 settlement (May 28, 2024)",
+        "verdict": "confirmed",
+        "evidence": "May 28, 2024 is the compliance date; the rule itself was effective May 5, 2023. No 2025-2026 Federal Register proposal to shorten further (T+0) found."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nasdaq-5635d-warrant-treatment",
+    "body": "Nasdaq",
+    "title": "Rule 5635(d) 20% rule: treatment of alternate-cashless-exercise and reset warrants",
+    "file_numbers": [
+      "SR-NASDAQ-2018-008",
+      "Release No. 34-84287"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": null,
+      "fr_publication": "2018-10-02",
+      "comment_deadline": null,
+      "approval": "2018-09-26",
+      "effective": null,
+      "compliance": null
+    },
+    "substance": "Rule 5635(d) requires shareholder approval for a non-public-offering issuance of 20% or more of pre-transaction shares priced below the Minimum Price (lower of the last close or five-day average close before signing), as amended in 2018. No Federal Register Nasdaq rule filing from 2024-2026 addressing alternate-cashless-exercise or reset warrants was found, and Nasdaq's interpretive guidance could not be retrieved, so the current treatment of these features is unverified.",
+    "pipe_impact": "Whether Nasdaq values alternate-cashless or reset features at their maximum share issuance decides if warrant-heavy PIPEs and registered directs need a shareholder vote, which is why such deals often condition exercise on stockholder approval.",
+    "impact_tags": [
+      "shareholder approval",
+      "pricing mechanics",
+      "deal structure"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2018/10/02/2018-21366/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-of-amendment-no-1-and",
+        "title": "Nasdaq SR-NASDAQ-2018-008: Order Granting Accelerated Approval To Modify Listing Rule 5635(d), 83 FR 49599",
+        "publisher": "Securities and Exchange Commission (Federal Register)",
+        "date": "2018-10-02",
+        "supporting_quote": "Under the proposal, shareholder approval will only be required for private placement transactions that are priced below the Minimum Price as described above."
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "A Nasdaq rule or guidance governs how 5635(d) treats alternate-cashless and reset warrants",
+        "verdict": "unverified",
+        "evidence": "Federal Register search (Nasdaq notices 2024-2026 mentioning 5635 or shareholder approval) found no such rule change. Nasdaq Listing Center FAQs returned HTTP 403; EDGAR proxy statements describing Nasdaq's approach are off-limits in this environment."
+      }
+    ],
+    "verification": "unverified",
+    "open_questions": [
+      "Retrieve Nasdaq Listing Center FAQs on Rule 5635(d) and warrant features once access is available, or use EDGAR (with the declared SEC User-Agent) to pull proxy proposals seeking approval for alternate cashless exercise or reset provisions, as SPEC 12.3 suggests.",
+      "Exact effective date of the 2018 Minimum Price amendment was not re-verified (approval order dated Sept. 26, 2018)."
+    ],
+    "last_verified_at": "2026-12-02"
+  }
+]
