@@ -146,6 +146,111 @@ MIGRATIONS: list[tuple[int, str, str]] = [
             resolution   VARCHAR
         );
     """),
+    (3, "phase2: deals, legs, terms (field-level provenance), deal_events, deal_parties, review_queue, restatements", """
+        CREATE TABLE deals (
+            deal_id            VARCHAR PRIMARY KEY,
+            cik                BIGINT NOT NULL,
+            primary_type       VARCHAR NOT NULL,   -- A..G (extraction/catalog.py)
+            sub_type           VARCHAR,
+            status             VARCHAR NOT NULL,   -- announced / closed / pending / terminated
+            announcement_date  DATE, signing_date DATE, pricing_date DATE, closing_date DATE,
+            termination_date   DATE, shareholder_approval_date DATE, registration_effective_date DATE,
+            quarter            VARCHAR,            -- attribution per SPEC §3.4
+            gross_proceeds_usd DOUBLE, cash_funded_usd DOUBLE, face_usd DOUBLE, committed_usd DOUBLE,
+            currency           VARCHAR DEFAULT 'USD',
+            flags              VARCHAR[],
+            candidate_id       VARCHAR,
+            created_at         TIMESTAMP DEFAULT now(),
+            updated_at         TIMESTAMP DEFAULT now()
+        );
+        CREATE TABLE legs (
+            deal_id        VARCHAR NOT NULL,
+            leg_id         VARCHAR NOT NULL,
+            security_type  VARCHAR NOT NULL,       -- common / prefunded_warrant / warrant / note / preferred / unit / ...
+            series         VARCHAR,
+            quantity       DOUBLE,
+            price          DOUBLE,
+            exercise_price DOUBLE,
+            term_years     DOUBLE,
+            PRIMARY KEY (deal_id, leg_id)
+        );
+        CREATE TABLE terms (
+            term_id        VARCHAR PRIMARY KEY,
+            deal_id        VARCHAR NOT NULL,
+            leg_id         VARCHAR,
+            field          VARCHAR NOT NULL,       -- name from extraction/catalog.py
+            value_json     JSON,
+            value_num      DOUBLE,
+            value_text     VARCHAR,
+            unit           VARCHAR,
+            null_reason    VARCHAR,                -- not_disclosed / redacted / not_found / ambiguous / pending_filing
+            is_estimate    BOOLEAN DEFAULT false,
+            effective_from DATE,
+            superseded_by  VARCHAR,                -- term_id of the newer version (amendments)
+            source_type    VARCHAR NOT NULL,       -- edgar / derived / manual / vendor (vendor never publishable)
+            accession      VARCHAR,
+            document       VARCHAR,
+            locator        VARCHAR,
+            quote          VARCHAR,
+            derived_from   VARCHAR[],              -- term_ids a derived value was computed from
+            extractor      VARCHAR,                -- rule / llm / human
+            model          VARCHAR,
+            schema_version VARCHAR,
+            confidence     DOUBLE,
+            reviewed_by    VARCHAR,
+            reviewed_at    TIMESTAMP,
+            created_at     TIMESTAMP DEFAULT now()
+        );
+        CREATE TABLE deal_events (
+            event_id    VARCHAR PRIMARY KEY,
+            deal_id     VARCHAR NOT NULL,
+            event_type  VARCHAR NOT NULL,          -- announced / priced / closed / tranche_funded / upsized / amended /
+                                                   -- reset_triggered / draw / conversion / default / terminated
+            event_date  DATE,
+            amount_usd  DOUBLE,
+            shares      DOUBLE,
+            price       DOUBLE,
+            accession   VARCHAR,
+            quote       VARCHAR,
+            is_lagged   BOOLEAN DEFAULT false      -- e.g. ELOC draws learned from the next 10-Q
+        );
+        CREATE TABLE deal_parties (
+            deal_id        VARCHAR NOT NULL,
+            party_name_raw VARCHAR NOT NULL,       -- as named in the filing
+            party_id       VARCHAR,                -- canonical party (Phase 3)
+            role           VARCHAR NOT NULL,       -- investor / placement_agent / underwriter / issuer_counsel / ...
+            sub_role       VARCHAR,                -- lead / co-agent / bookrunner / co-manager
+            allocation_usd DOUBLE,
+            is_estimate    BOOLEAN DEFAULT false,
+            accession      VARCHAR,
+            document       VARCHAR,
+            quote          VARCHAR,
+            PRIMARY KEY (deal_id, party_name_raw, role)
+        );
+        CREATE TABLE review_queue (
+            item_id     VARCHAR PRIMARY KEY,
+            deal_id     VARCHAR,
+            term_id     VARCHAR,
+            reason      VARCHAR NOT NULL,          -- low_confidence / validation:<rule> / top50 / league_top10 / ...
+            severity    VARCHAR NOT NULL,          -- high / medium / low
+            detail      VARCHAR,
+            status      VARCHAR DEFAULT 'open',    -- open / approved / edited / rejected
+            created_at  TIMESTAMP DEFAULT now(),
+            resolved_by VARCHAR,
+            resolved_at TIMESTAMP,
+            resolution  VARCHAR
+        );
+        CREATE TABLE restatements (
+            restatement_id VARCHAR PRIMARY KEY,
+            edition        VARCHAR NOT NULL,       -- edition in which the original value was published
+            deal_id        VARCHAR,
+            field          VARCHAR,
+            old_value      VARCHAR,
+            new_value      VARCHAR,
+            reason         VARCHAR,
+            recorded_at    TIMESTAMP DEFAULT now()
+        );
+    """),
 ]
 
 
