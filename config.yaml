@@ -66,6 +66,17 @@ metrics:
   return_horizons: [1, 5, 30, 90]
   benchmark_index: null         # FILL IN: Russell Microcap identifier in the market-data feed (to confirm with Brian)
 
+listing:
+  cusp_weights:                 # SPEC §11.4; see src/pipereport/listing/cusp.py (sum 100; descriptive screen only)
+    bid_streak: 20
+    bid_share_30: 10
+    accelerated: 15
+    low_price_floor: 5
+    equity: 15
+    market_value: 10
+    reverse_split: 10
+    filing_stress: 15
+
 discovery:
   recall_target: 0.95
   vendor_match_window_business_days: 10
