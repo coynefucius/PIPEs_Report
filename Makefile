@@ -2,7 +2,7 @@
 UV ?= uv
 RUN = $(UV) run --quiet python -m pipereport.cli
 
-.PHONY: setup test test-network probe phase0-test backfill daily qa league report cut freeze
+.PHONY: setup test test-network probe phase0-test discover recall backfill daily qa league report cut freeze
 
 setup:
 	$(UV) sync
@@ -18,6 +18,13 @@ probe:
 
 phase0-test:
 	$(RUN) phase0-test $(if $(DATE),--date $(DATE),)
+
+# Phase 1. Sweep a wider window than the month so announcements before a closing are seen.
+discover:
+	$(RUN) discover --start $(START) --end $(END)
+
+recall:
+	$(RUN) recall --month $(MONTH)
 
 # Later phases (they exit with "not built yet" until their phase lands)
 backfill:

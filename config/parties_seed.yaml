@@ -1,0 +1,92 @@
+# Seed parties for party sweeps (SPEC §8). `name` is the spec's name. `search_terms` are discovery
+# queries only: a term becomes a verified alias in `party_aliases` only after it is matched in a filing.
+# Terms marked unverified were added from general knowledge of the firm's legal name and must be
+# confirmed against filings before use in any published output.
+eloc_ppa_providers:
+  - {name: "Yorkville", search_terms: ["YA II PN", "Yorkville Advisors"]}
+  - {name: "Lincoln Park Capital Fund", search_terms: ["Lincoln Park Capital Fund"]}
+  - {name: "B. Riley Principal Capital II", search_terms: ["B. Riley Principal Capital II"]}
+  - {name: "CF Principal Investments (Cantor ChEF)", search_terms: ["CF Principal Investments"]}
+  - {name: "Keystone Capital Partners", search_terms: ["Keystone Capital Partners"]}
+  - {name: "White Lion Capital", search_terms: ["White Lion Capital"]}
+  - {name: "Tumim Stone Capital", search_terms: ["Tumim Stone Capital"]}
+  - {name: "Arena Business Solutions", search_terms: ["Arena Business Solutions"]}
+  - {name: "GHS Investments", search_terms: ["GHS Investments"]}
+  - {name: "Alumni Capital", search_terms: ["Alumni Capital"]}
+  - {name: "Triton Funds", search_terms: ["Triton Funds"]}
+  - {name: "Mast Hill Fund", search_terms: ["Mast Hill Fund"]}
+  - {name: "Ionic Ventures", search_terms: ["Ionic Ventures"]}
+  - {name: "Helena Global Investment Opportunities 1", search_terms: ["Helena Global Investment Opportunities"]}
+convert_pipe_investors:
+  - {name: "Alpha Capital Anstalt", search_terms: ["Alpha Capital Anstalt"]}
+  - {name: "Armistice", search_terms: ["Armistice Capital"], unverified: true}
+  - {name: "Anson", search_terms: ["Anson Investments", "Anson Funds"], unverified: true}
+  - {name: "Hudson Bay", search_terms: ["Hudson Bay Master Fund", "Hudson Bay Capital"], unverified: true}
+  - {name: "Iroquois", search_terms: ["Iroquois Master Fund", "Iroquois Capital"], unverified: true}
+  - {name: "Intracoastal", search_terms: ["Intracoastal Capital"], unverified: true}
+  - {name: "CVI/Heights", search_terms: ["CVI Investments", "Heights Capital Management"]}
+  - {name: "3i", search_terms: ["3i, LP"], unverified: true}
+  - {name: "L1 Capital", search_terms: ["L1 Capital"]}
+  - {name: "Lind", search_terms: ["Lind Global", "The Lind Partners"]}
+  - {name: "High Trail", search_terms: ["High Trail"]}
+  - {name: "ATW", search_terms: ["ATW Partners", "ATW Opportunities"], unverified: true}
+  - {name: "Ayrton/Alto", search_terms: ["Ayrton Capital", "Alto Opportunity Master Fund"], unverified: true}
+  - {name: "Streeterville", search_terms: ["Streeterville Capital"], unverified: true}
+  - {name: "Empery", search_terms: ["Empery Asset", "Empery Tax Efficient"], unverified: true}
+  - {name: "Bigger Capital", search_terms: ["Bigger Capital"]}
+  - {name: "District 2", search_terms: ["District 2 Capital"], unverified: true}
+  - {name: "1800 Diagonal Lending", search_terms: ["1800 Diagonal Lending"]}
+fpa_non_redemption_providers:
+  - {name: "Meteora", search_terms: ["Meteora Capital", "Meteora Special Opportunity Fund"], unverified: true}
+  - {name: "Vellar", search_terms: ["Vellar Opportunity", "Vellar Opportunities"], unverified: true}
+  - {name: "Polar", search_terms: ["Polar Multi-Strategy", "Polar Asset Management"], unverified: true}
+  - {name: "Atsion", search_terms: ["Atsion"], unverified: true}
+  - {name: "New Circle", search_terms: ["New Circle Capital", "New Circle Principal"], unverified: true}
+placement_agents_underwriters:
+  - {name: "H.C. Wainwright", search_terms: ["H.C. Wainwright"]}
+  - {name: "Maxim", search_terms: ["Maxim Group"], unverified: true}
+  - {name: "ThinkEquity", search_terms: ["ThinkEquity"]}
+  - {name: "Aegis", search_terms: ["Aegis Capital"], unverified: true}
+  - {name: "Roth", search_terms: ["Roth Capital Partners"], unverified: true}
+  - {name: "A.G.P./Alliance Global Partners", search_terms: ["A.G.P./Alliance Global Partners", "Alliance Global Partners"]}
+  - {name: "Spartan", search_terms: ["Spartan Capital Securities"], unverified: true}
+  - {name: "Univest", search_terms: ["Univest Securities"], unverified: true}
+  - {name: "D. Boral", search_terms: ["D. Boral Capital"], unverified: true}
+  - {name: "Dawson James", search_terms: ["Dawson James Securities"], unverified: true}
+  - {name: "Joseph Gunnar", search_terms: ["Joseph Gunnar"]}
+  - {name: "Kingswood", search_terms: ["Kingswood Capital", "Kingswood Investments"], unverified: true}
+  - {name: "Craig-Hallum", search_terms: ["Craig-Hallum"]}
+  - {name: "Ladenburg", search_terms: ["Ladenburg Thalmann"], unverified: true}
+  - {name: "Lucid", search_terms: ["Lucid Capital Markets"], unverified: true}
+  - {name: "R.F. Lafferty", search_terms: ["R.F. Lafferty"]}
+  - {name: "Chardan", search_terms: ["Chardan Capital Markets"], unverified: true}
+  - {name: "EarlyBirdCapital", search_terms: ["EarlyBirdCapital"]}
+  - {name: "BTIG", search_terms: ["BTIG"]}
+  - {name: "Cantor", search_terms: ["Cantor Fitzgerald"], unverified: true}
+  - {name: "Clear Street", search_terms: ["Clear Street"]}
+  - {name: "Cohen & Company Capital Markets", search_terms: ["Cohen & Company Capital Markets"]}
+  - {name: "Brookline", search_terms: ["Brookline Capital Markets"], unverified: true}
+  - {name: "Benchmark", search_terms: ["The Benchmark Company"], unverified: true}
+  - {name: "Titan Partners", search_terms: ["Titan Partners"]}
+  - {name: "Rodman & Renshaw", search_terms: ["Rodman & Renshaw"]}
+  - {name: "Boustead", search_terms: ["Boustead Securities"], unverified: true}
+  - {name: "Network 1", search_terms: ["Network 1 Financial"], unverified: true}
+  - {name: "WallachBeth", search_terms: ["WallachBeth"]}
+counsel:
+  - {name: "Ellenoff Grossman & Schole", search_terms: ["Ellenoff Grossman"]}
+  - {name: "Lucosky Brookman", search_terms: ["Lucosky Brookman"]}
+  - {name: "Sichenzia Ross Ference Carmel", search_terms: ["Sichenzia Ross"]}
+  - {name: "Sullivan & Worcester", search_terms: ["Sullivan & Worcester"]}
+  - {name: "Kelley Drye", search_terms: ["Kelley Drye"]}
+  - {name: "Haynes and Boone", search_terms: ["Haynes and Boone"]}
+  - {name: "Loeb & Loeb", search_terms: ["Loeb & Loeb"]}
+  - {name: "Lowenstein Sandler", search_terms: ["Lowenstein Sandler"]}
+  - {name: "Pryor Cashman", search_terms: ["Pryor Cashman"]}
+  - {name: "McDermott Will & Schulte", search_terms: ["McDermott Will & Schulte", "Schulte Roth"]}
+  - {name: "Mintz", search_terms: ["Mintz, Levin", "Mintz Levin"], unverified: true}
+  - {name: "Olshan", search_terms: ["Olshan Frome"], unverified: true}
+  - {name: "Hunter Taubman Fischer & Li", search_terms: ["Hunter Taubman"]}
+  - {name: "Ortoli Rosenstadt", search_terms: ["Ortoli Rosenstadt"]}
+  - {name: "Carmel Milazzo & Feil", search_terms: ["Carmel, Milazzo", "Carmel Milazzo"]}
+  # Greenberg Traurig, White & Case, Kirkland, Skadden: too much non-PIPE volume for EDGAR-wide sweeps;
+  # they are picked up from deal documents instead.

@@ -1,0 +1,40 @@
+# Phrase-sweep lexicon (SPEC §5.2). Seed list; expand from data and log additions in DECISIONS.md.
+# Each phrase is searched as an exact phrase in EDGAR full-text search and in the local FTS index.
+# `financing: true` means a hit counts as a financing signal for deal candidates.
+groups:
+  eloc_ppa:
+    financing: true
+    phrases: ["standby equity purchase agreement", "equity purchase agreement", "common stock purchase agreement",
+              "committed equity facility", "ChEF", "equity line", "pre-paid advance", "purchase notice",
+              "VWAP purchase", "commitment shares"]
+  converts_prefs:
+    financing: true
+    phrases: ["senior secured convertible note", "convertible promissory note", "original issue discount",
+              "alternate conversion price", "certificate of designations", "convertible preferred stock",
+              "stated value"]
+  common_warrants:
+    financing: true
+    phrases: ["registered direct offering", "private placement", "pre-funded warrants", "Series A warrants",
+              "Series B warrants", "warrant inducement", "inducement letter", "placement agency agreement",
+              "best efforts"]
+  spac:
+    financing: true
+    phrases: ["business combination agreement", "forward purchase agreement", "prepaid forward",
+              "non-redemption agreement", "backstop", "trust account", "extension"]
+  other:
+    financing: true
+    phrases: ["3(a)(10)", "exchange agreement", "forbearance", "event of default", "digital asset treasury"]
+
+# Root forms swept for every phrase and party (one EFTS query per form; see edgar/efts.py on combined forms).
+sweep_forms: ["8-K", "6-K", "424B5", "424B4", "424B3", "424B1", "424B7", "S-1", "F-1", "S-3", "F-3",
+              "D", "SC 13G", "SC 13D", "DEF 14A", "PRE 14A", "S-4", "F-4", "425"]
+
+# Phrases too generic to sweep on their own in high-volume forms; they still run in the local index,
+# where they are combined with other signals. Edit as the data shows.
+efts_skip:
+  - {phrase: "extension", reason: "matches nearly every filing; used only in the local index with SPAC context"}
+  - {phrase: "stated value", reason: "too generic for EDGAR-wide sweep"}
+  - {phrase: "purchase notice", reason: "too generic for EDGAR-wide sweep"}
+  - {phrase: "backstop", reason: "too generic for EDGAR-wide sweep"}
+  - {phrase: "event of default", reason: "appears in most debt documents; local index only"}
+  - {phrase: "trust account", reason: "appears in every SPAC periodic report; local index only"}

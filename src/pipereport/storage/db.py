@@ -55,6 +55,97 @@ MIGRATIONS: list[tuple[int, str, str]] = [
             PRIMARY KEY (accession, filename)
         );
     """),
+    (2, "phase1: issuers, discovery_hits, vendor_records, vendor_deals, vendor_matches, gap_queue, deal_candidates", """
+        CREATE TABLE issuers (
+            cik                     BIGINT PRIMARY KEY,
+            name                    VARCHAR,
+            tickers                 VARCHAR[],
+            exchanges               VARCHAR[],      -- as reported by EDGAR submissions JSON at fetch time
+            listing_bucket          VARCHAR,        -- nasdaq / nyse / nyse_american / otc / other / none
+            sic                     VARCHAR,
+            sic_description         VARCHAR,
+            is_blank_check          BOOLEAN,        -- SIC 6770
+            is_fpi                  BOOLEAN,        -- files 20-F / 40-F / 6-K
+            state_of_incorporation  VARCHAR,
+            business_state_or_country VARCHAR,      -- EDGAR code: US state or country code
+            business_is_foreign     BOOLEAN,
+            entity_type             VARCHAR,
+            filer_category          VARCHAR,
+            fiscal_year_end         VARCHAR,
+            former_names            JSON,
+            submissions_fetched_at  TIMESTAMP,
+            listing_status_note     VARCHAR         -- caveat: exchanges are current, not as of the deal date
+        );
+        CREATE TABLE discovery_hits (
+            accession   VARCHAR NOT NULL,
+            route       VARCHAR NOT NULL,   -- items / efts_phrase / efts_party / local_fts / form
+            signal      VARCHAR NOT NULL,   -- e.g. item:3.02, phrase:standby equity purchase agreement, party:yorkville
+            cik         BIGINT,
+            form        VARCHAR,
+            filed_at    DATE,
+            detail      VARCHAR,
+            found_at    TIMESTAMP DEFAULT now(),
+            PRIMARY KEY (accession, route, signal)
+        );
+        CREATE TABLE vendor_records (
+            record_id        VARCHAR PRIMARY KEY,   -- sha256 of vendor + source_ref + listing text
+            vendor           VARCHAR NOT NULL,
+            feed             VARCHAR NOT NULL,      -- pipe_daily / export / newsletter
+            received_date    DATE,
+            source_ref       VARCHAR,               -- e.g. Gmail message id or export file name
+            section          VARCHAR,
+            issuer_name      VARCHAR,
+            ticker           VARCHAR,
+            exchange         VARCHAR,
+            announce_date    DATE,
+            close_date       DATE,
+            pricing_date     DATE,
+            security_type    VARCHAR,
+            deal_type        VARCHAR,
+            amount_usd       DOUBLE,
+            price_per_share  DOUBLE,
+            investors        VARCHAR[],
+            placement_agents VARCHAR[],
+            legal_counsel    VARCHAR[],
+            vendor_deal_id   VARCHAR,
+            vendor_deal_key  VARCHAR,               -- our dedup key across daily issues
+            raw              JSON,
+            loaded_at        TIMESTAMP DEFAULT now()
+        );
+        CREATE TABLE deal_candidates (
+            candidate_id  VARCHAR PRIMARY KEY,      -- <cik>:<first accession>
+            cik           BIGINT NOT NULL,
+            first_filed   DATE,
+            last_filed    DATE,
+            accessions    VARCHAR[],
+            signals       VARCHAR[],
+            strength      VARCHAR,                  -- strong / weak
+            built_at      TIMESTAMP DEFAULT now()
+        );
+        CREATE TABLE vendor_matches (
+            vendor           VARCHAR NOT NULL,
+            vendor_deal_key  VARCHAR NOT NULL,
+            cik              BIGINT,
+            candidate_id     VARCHAR,
+            match_method     VARCHAR,               -- ticker / name / none
+            status           VARCHAR NOT NULL,      -- matched / unmatched / out_of_scope
+            detail           VARCHAR,
+            matched_at       TIMESTAMP DEFAULT now(),
+            PRIMARY KEY (vendor, vendor_deal_key)
+        );
+        CREATE TABLE gap_queue (
+            gap_id       VARCHAR PRIMARY KEY,
+            kind         VARCHAR NOT NULL,          -- vendor_not_found / edgar_not_in_vendor
+            vendor       VARCHAR,
+            vendor_deal_key VARCHAR,
+            cik          BIGINT,
+            candidate_id VARCHAR,
+            reason       VARCHAR,
+            opened_at    TIMESTAMP DEFAULT now(),
+            resolved_at  TIMESTAMP,
+            resolution   VARCHAR
+        );
+    """),
 ]
 
 

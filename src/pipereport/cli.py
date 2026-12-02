@@ -9,7 +9,7 @@ from datetime import date, timedelta
 from .config import load_settings
 
 NOT_BUILT = {
-    "backfill": "Phase 5", "daily": "Phase 1/7", "qa": "Phase 6", "league": "Phase 3",
+    "backfill": "Phase 5", "daily": "Phase 7", "qa": "Phase 6", "league": "Phase 3",
     "report": "Phase 6", "cut": "Phase 7", "freeze": "Phase 7",
 }
 
@@ -55,6 +55,73 @@ def cmd_phase0(args: argparse.Namespace) -> int:
     return 0
 
 
+def _month_bounds(month: str) -> tuple[date, date]:
+    y, m = (int(x) for x in month.split("-"))
+    start = date(y, m, 1)
+    end = (date(y + (m == 12), m % 12 + 1, 1) - timedelta(days=1))
+    return start, end
+
+
+def cmd_discover(args: argparse.Namespace) -> int:
+    from .discovery import candidates, efts_sweep, index_sweep
+    from .edgar.client import EdgarClient
+    settings = load_settings()
+    if not settings.sec_user_agent_declared:
+        print("SEC_USER_AGENT is not set (needs an org name and contact email); see docs/STATUS.md.", file=sys.stderr)
+        return 2
+    start, end = date.fromisoformat(args.start), date.fromisoformat(args.end)
+    with EdgarClient.from_settings(settings) as client:
+        if not args.skip_index:
+            r = index_sweep.sweep(settings, client, start, end)
+            print(f"index sweep: {r.filings} filings, {r.issuers_profiled} issuers profiled, "
+                  f"{len(r.structured_note_ciks)} structured-note CIKs, days without index: {r.days_without_index}")
+            (settings.reports_dir / "phase1").mkdir(parents=True, exist_ok=True)
+            (settings.reports_dir / "phase1" / f"structured_note_ciks_{start}_{end}.txt").write_text(
+                "\n".join(map(str, r.structured_note_ciks)))
+        if not args.skip_fulltext:
+            from .discovery import fulltext
+            ft = fulltext.build_and_sweep(settings, client, start, end, progress=lambda s: print(s, flush=True))
+            print(f"local full-text index: {ft}")
+        if not args.skip_efts:
+            e = efts_sweep.sweep(settings, client, start, end, progress=lambda s: None)
+            print(f"EFTS sweeps: {e.queries} queries, {e.hits} hits, {e.filings_new} filings not in the index sweep, "
+                  f"{len(e.errors)} errors, truncated: {e.truncated}")
+        print(f"requests: {client.stats}")
+    from .storage import db as dbmod
+    snc_file = settings.reports_dir / "phase1" / f"structured_note_ciks_{start}_{end}.txt"
+    snc = {int(x) for x in snc_file.read_text().split()} if snc_file.exists() else set()
+    con = dbmod.connect(settings.db_path)
+    try:
+        counts = candidates.build(con, start, end, snc)
+    finally:
+        con.close()
+    print(f"candidates: {counts}")
+    return 0
+
+
+def cmd_recall(args: argparse.Namespace) -> int:
+    from .discovery import recall
+    from .discovery.report import write_recall_report
+    from .storage import db as dbmod
+    from .vendors import privateraise
+    settings = load_settings()
+    start, end = _month_bounds(args.month)
+    folder = settings.data_dir / "vendor" / "privateraise" / "pipe_daily"
+    con = dbmod.connect(settings.db_path)
+    try:
+        loaded = privateraise.ingest(con, folder)
+        res = recall.run(con, folder, start, end)
+    finally:
+        con.close()
+    path = write_recall_report(res, settings.reports_dir / "phase1")
+    print(f"vendor records loaded: {loaded}")
+    print(f"recall {res.month}: {res.matched}/{res.benchmark} = {res.recall:.1%}  excluded: {res.excluded}")
+    print(f"misses by reason: {res.misses_by_reason}")
+    print(f"EDGAR-only candidates in month: {len(res.edgar_only)}")
+    print(f"report: {path}")
+    return 0
+
+
 def cmd_not_built(args: argparse.Namespace) -> int:
     print(f"`{args.command}` is not built yet (arrives in {NOT_BUILT[args.command]}; see docs/SPEC.md §18).",
           file=sys.stderr)
@@ -68,6 +135,16 @@ def main(argv: list[str] | None = None) -> int:
     p0 = sub.add_parser("phase0-test", help="pull one day's 8-Ks and list Item 3.02 filings")
     p0.add_argument("--date", help="YYYY-MM-DD (default: previous business day)")
     p0.set_defaults(func=cmd_phase0)
+    d = sub.add_parser("discover", help="Phase 1 discovery: index sweep, EFTS sweeps, deal candidates")
+    d.add_argument("--start", required=True)
+    d.add_argument("--end", required=True)
+    d.add_argument("--skip-index", action="store_true")
+    d.add_argument("--skip-efts", action="store_true")
+    d.add_argument("--skip-fulltext", action="store_true")
+    d.set_defaults(func=cmd_discover)
+    rc = sub.add_parser("recall", help="Phase 1 recall vs PrivateRaise for a month (YYYY-MM)")
+    rc.add_argument("--month", required=True)
+    rc.set_defaults(func=cmd_recall)
     for name in NOT_BUILT:
         sp = sub.add_parser(name, help=f"not built yet ({NOT_BUILT[name]})")
         sp.add_argument("rest", nargs="*")
