@@ -33,6 +33,7 @@ def export_snapshot(db_path: Path, out_dir: Path, repo_root: Path | None = None)
     out_dir = Path(out_dir)
     if out_dir.exists():
         shutil.rmtree(out_dir)
+    out_dir.parent.mkdir(parents=True, exist_ok=True)  # DuckDB creates the leaf directory only
     con = duckdb.connect(str(db_path), read_only=True)
     try:
         con.execute(f"EXPORT DATABASE '{out_dir}' (FORMAT PARQUET)")
