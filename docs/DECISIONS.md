@@ -3,6 +3,26 @@
 Every change to `docs/SPEC.md`, and every methodology or engineering decision the spec leaves open, is
 recorded here with its date and reason. Newest first.
 
+## 2026-12-02: build decisions while Phase 1 waits on the SEC User-Agent
+
+- **D-016 ELOCs in overall league tables.** SPEC §3.4 says ELOC commitments are never added to PIPE
+  gross proceeds. Overall investor and agent tables therefore count an ELOC as a deal with $0, and ELOC
+  providers are ranked by committed $ in their own table (SPEC §13); drawn $ is a separate lagged
+  column. Converts are sized by cash funded, everything else by gross proceeds.
+- **D-017 Base-price session rule.** "Before announcement" (SPEC §2.6) is applied by session: the
+  announcement day's close counts only if the news came after 4:00 pm ET. If the time is unknown, the
+  day is excluded and the deal is flagged for review.
+- **D-018 Post-deal horizons.** T+k is the close of the k-th session that closes after the
+  announcement; the index return runs from the last base-price close to T+k; excess return = stock
+  return − index return.
+- **D-019 Effective discount.** Value given up ÷ market value at base of the shares sold (common +
+  pre-funded). Value given up = price discount + cash fees and reimbursed expenses + Black-Scholes value
+  of investor and agent warrants (vol: 90 trading days realized, capped at 150%; rate: Treasury CMT for
+  the warrant's term, converted to continuous). Flagged as understated when warrants carry resets or
+  alternate cashless exercise.
+- **D-020 Entity matching thresholds.** Fuzzy auto-match at ≥ 0.97 similarity and only against a
+  verified alias; 0.80–0.97 goes to a human; seed search terms never count as verified.
+
 ## 2026-12-02: Phase 0 sign-off answers (SPEC §0 filled in)
 
 - **D-010 Report title:** "Clover Capital Quarterly Micro and Small Cap PIPEs Report" (Brian, 2026-12-02;
