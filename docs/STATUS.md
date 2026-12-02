@@ -1,4 +1,53 @@
-# Status: Phase 0 (Setup & access), 2026-12-01
+# Status, 2026-12-02
+
+**Phase 0 is signed off except one item:** the SEC daily-index route still needs `SEC_USER_AGENT` (see
+blockers). **Phase 1 is built but not yet run.** While waiting, groundwork for Phases 2, 3, 4 and 4b
+was built and tested. 86 offline tests pass.
+
+## Blockers (all on Brian)
+
+1. **`SEC_USER_AGENT`** ("Helena Partners" + Brian's email, D-011). A privacy guard stops Claude from
+   writing the email itself. Brian sets it in `.env` (a `!` command in the session) and as an
+   environment variable in the cloud environment settings. Blocks the Phase 1 run and all EDGAR documents.
+2. **`ANTHROPIC_API_KEY`** as an environment variable in the environment settings (Phase 2 extraction).
+3. **OK to create the private GitHub data repository** for snapshots (D-015).
+4. **Vendor exports via Chrome.** Not reachable from the cloud session; needs a Claude session on
+   Brian's computer that saves exports to a shared folder (D-013).
+5. **Bloomberg pull** per `docs/MARKET_DATA_REQUEST.md` (Phase 4), plus counsel's view on Bloomberg licensing (D-014).
+
+## Phase 1 (Discovery): built, waiting on the SEC User-Agent
+
+- `make discover START=2026-09-01 END=2026-11-13`: daily index sweep over the SPEC §5.1 forms; issuer
+  profiles and 8-K items from EDGAR submissions JSON; local SQLite FTS5 index of 8-K/6-K/424B documents
+  and deal exhibits; phrase and party sweeps through EDGAR full-text search; deal candidates from
+  rules R1–R8.
+- `make recall MONTH=2026-10`: matches PrivateRaise placements to EDGAR candidates, fills `gap_queue`,
+  writes an internal report under `data/reports/phase1/`.
+- **Benchmark ready:** 32 PrivateRaise PIPE Daily issues (Oct 1 – Nov 13) parsed into 496 listings,
+  338 distinct placements, of which **154 have an October 2026 closing/announced date** (123 closed,
+  29 definitive agreement, 1 announced, 1 cancelled). Types: 88 PIPE (unregistered), 58 registered
+  direct, 5 Rule 144A, 3 registered direct CMPO. PIPE Daily lists no investors and only placements
+  matching the subscription's selection settings (no ELOCs/ATMs appeared), so recall is measured
+  against that filtered set.
+
+## Built ahead of schedule (tested; inputs pending)
+
+| Phase | What | Where |
+|---|---|---|
+| 2 | Field catalog for types A–G (incl. 23/5 definition fields), JSON schemas with {value, unit, quote, document, locator, confidence, null_reason}; §7.3 validators; publishability gate; tables `deals`, `legs`, `terms`, `deal_events`, `deal_parties`, `review_queue`, `restatements` | `extraction/`, migration 3 |
+| 3 | Entity resolution (exact → fuzzy → human, never auto-merge below 0.97 or against unverified aliases), vehicle → manager rollups, successor history, merge log; league-table credit engine (full + apportioned, estimates flagged, ELOCs kept out of PIPE $, prior-quarter rank, % verified, 90% gate) | `entities/`, `league/`, migration 4 |
+| 4 | Base price (session-aware, review flags), post-deal returns vs index, Black-Scholes, realized vol, Treasury curve, effective discount, dilution, buckets; `prices` interface with a CSV source for Bloomberg exports | `metrics/`, `prices/` |
+| 4b | Cusp indicators and score (weights in config) | `listing/cusp.py` |
+| 4b | Regulatory tracker and listing-rule table: research agents verifying every SPEC §12.3 item and rulebook threshold from primary sources | `reference/` (in progress) |
+| 6 | Prose number checker (SPEC §2.8) | `report/numbers.py` |
+| ops | Parquet snapshots with manifest hashes; publish to the data repo once approved | `storage/snapshot.py`, `make snapshot` |
+
+Methodology decisions D-016 to D-020 (ELOCs in league tables, base-price session rule, return
+horizons, effective-discount formula, entity thresholds) are in `docs/DECISIONS.md` for Brian's review.
+
+---
+
+# Phase 0 report (2026-12-01)
 
 **State: built and tested; waiting for Brian's sign-off (SPEC §18).** One acceptance item is only partly
 met: the www.sec.gov route needs the SEC User-Agent from SPEC §0 (see Open questions, Q1).
