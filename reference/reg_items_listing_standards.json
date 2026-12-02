@@ -1,0 +1,577 @@
+[
+  {
+    "item_id": "nasdaq-23x5",
+    "body": "Nasdaq",
+    "title": "Nasdaq 23/5 trading (Day Session 4:00 am-8:00 pm ET plus Night Session 9:00 pm-4:00 am ET)",
+    "file_numbers": [
+      "SR-NASDAQ-2025-109",
+      "Release No. 34-104563",
+      "Release No. 34-105199",
+      "SR-NASDAQ-2026-057",
+      "Release No. 34-105860",
+      "SR-NASDAQ-2026-100",
+      "Release No. 34-106976",
+      "SR-NASDAQ-2026-102",
+      "Release No. 34-106968",
+      "SR-NASDAQ-2026-047",
+      "Release No. 34-105590",
+      "SR-CboeEDGX-2026-019",
+      "Release No. 34-105587",
+      "SR-NYSEARCA-2024-89",
+      "Release No. 34-102400",
+      "SR-NYSEARCA-2026-53",
+      "Release No. 34-105532",
+      "SR-MEMX-2026-28",
+      "Release No. 34-106310"
+    ],
+    "status": "approved",
+    "dates": {
+      "filed": "2025-12-29",
+      "fr_publication": "2026-01-13",
+      "comment_deadline": "2026-02-03",
+      "approval": "2026-04-10",
+      "effective": "2026-12-06",
+      "compliance": null
+    },
+    "substance": "The SEC's Division of Trading and Markets approved, on an accelerated basis, Nasdaq's plan to trade NMS stocks in two sessions: the existing 4:00 am-8:00 pm ET Day Session and a new 9:00 pm-4:00 am ET Night Session, with a one-hour pause each weekday evening and the week opening Sunday at 9:00 pm. The Night Session may not start until the SIPs can carry overnight quotes and trades and Nasdaq files a further readiness rule change; Nasdaq and other exchanges now point to a Sunday, December 6, 2026 start. A companion filing (SR-NASDAQ-2026-100, replacing SR-NASDAQ-2026-057) makes corporate-action halts mandatory for splits, symbol/CUSIP changes, large stock dividends, de-SPACs, spin-offs and mergers, with the halt imposed before 9:00 pm the evening before the effective date and trading resuming via the Halt Cross at 8:00 am, operative December 6, 2026.",
+    "pipe_impact": "Deal documents that key off \"Trading Day\", VWAP, closing price or the Nasdaq Minimum Price must now say whether Night Session prints count, which drives ELOC purchase prices and volume caps, variable-conversion lookbacks and reset triggers. Reverse-split resets and draw settlement timing also shift because corporate-action halts now run overnight and reopen at 8:00 am.",
+    "impact_tags": [
+      "pricing mechanics",
+      "deal structure",
+      "settlement",
+      "disclosure cadence"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/04/15/2026-07259/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-of-amendment-nos-2-and-3",
+        "title": "Nasdaq; Notice of Filing of Amendment Nos. 2 and 3 and Order Granting Accelerated Approval ... To Extend the Exchange's Trading Hours to 23 Hours a Day, Five Days a Week (Release No. 34-105199; SR-Nasdaq-2025-109; 91 FR 20222)",
+        "publisher": "Federal Register / SEC (Division of Trading and Markets, delegated authority)",
+        "date": "2026-04-15",
+        "supporting_quote": "is approving the Amended Proposal, on an accelerated basis."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24071/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
+        "title": "Nasdaq; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 4120 Regarding Regulatory Halts Associated With Corporate Actions (Release No. 34-106976; SR-NASDAQ-2026-100; 91 FR 76823)",
+        "publisher": "Federal Register / SEC",
+        "date": "2026-11-27",
+        "supporting_quote": "the Exchange has designated it to become operative on December 6, 2026, in place of SR-NASDAQ-2026-057, which would otherwise have become operative on that date at the commencement of 23/5 Trading."
+      },
+      {
+        "url": "https://www.nasdaq.com/23-5-trading",
+        "title": "23/5 Trading Information Hub (FAQ)",
+        "publisher": "Nasdaq",
+        "date": "2026-12-02",
+        "supporting_quote": "The industry’s transition to a 23-hour trading day is currently expected to occur on Sunday, December 6, 2026, pending SIP readiness as well as any applicable SEC rule changes."
+      },
+      {
+        "url": "https://www.nasdaqtrader.com/tradernews.aspx?id=dn2026-8",
+        "title": "Data News #2026-8: Direct 9:00 PM to 4:00 AM Market Data Access Now Available for Nasdaq's 23/5 Trading",
+        "publisher": "Nasdaq Trader",
+        "date": "2026-09-24",
+        "supporting_quote": "This change is expected to launch on Sunday, December 6th, 2026."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/06/03/2026-11038/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-of-amendment-no-1-and-order",
+        "title": "Cboe EDGX; Notice of Filing of Amendment No. 1 and Order Granting Accelerated Approval ... To Extend the Exchange's Trading Hours to 23 Hours per Day, Five Days per Week (Release No. 34-105587; SR-CboeEDGX-2026-019; 91 FR 33238)",
+        "publisher": "Federal Register / SEC",
+        "date": "2026-06-03",
+        "supporting_quote": "Order Granting Accelerated Approval of a Proposed Rule Change, as Amended by Amendment No. 1, To Extend the Exchange's Trading Hours to 23 Hours per Day, Five Days per Week"
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2025/02/18/2025-02688/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-of-amendment-no-2-and-order-granting",
+        "title": "NYSE Arca; Notice of Filing of Amendment No. 2 and Order Granting Accelerated Approval ... To Lengthen Current Extended Trading Sessions (Release No. 34-102400; SR-NYSEARCA-2024-89; 90 FR 9794)",
+        "publisher": "Federal Register / SEC",
+        "date": "2025-02-18",
+        "supporting_quote": "Order Granting Accelerated Approval of a Proposed Rule Change, as Modified by Amendment Nos. 1 and 2, To Lengthen Current Extended Trading Sessions"
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/05/27/2026-10450/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-proposed",
+        "title": "NYSE Arca; Notice of Filing and Immediate Effectiveness ... To Amend Temporary Rule 7.34-E(T) To Provide for an Overnight Trading Session ... (Release No. 34-105532; SR-NYSEARCA-2026-53; 91 FR 31509)",
+        "publisher": "Federal Register / SEC",
+        "date": "2026-05-27",
+        "supporting_quote": "In light of the industry's plan to launch Extended Hours Trading on December 6, 2026,"
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/09/14/2026-18662/self-regulatory-organizations-memx-llc-notice-of-filing-and-immediate-effectiveness-of-a-proposed",
+        "title": "MEMX; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Rules To Permit Trading 23 Hours per Day, Five Days per Week (Release No. 34-106310; SR-MEMX-2026-28; 91 FR 58185)",
+        "publisher": "Federal Register / SEC",
+        "date": "2026-09-14",
+        "supporting_quote": "Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Rules To Permit Trading 23 Hours per Day, Five Days per Week"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "url": "https://corpgov.law.harvard.edu/2026/10/21/nyse-arca-and-nasdaq-to-launch-extended-trading-what-companies-should-consider/",
+        "title": "NYSE Arca and Nasdaq to Launch Extended Trading: What Companies Should Consider (Harvard Law School Forum on Corporate Governance)"
+      }
+    ],
+    "seed_baseline_check": [
+      {
+        "claim": "SEC approved the framework in April 2026.",
+        "verdict": "confirmed",
+        "evidence": "Approval order dated April 10, 2026 (Release No. 34-105199, SR-NASDAQ-2025-109), issued by the Division of Trading and Markets under delegated authority and published at 91 FR 20222 on April 15, 2026. No petition-for-review order found in the Federal Register."
+      },
+      {
+        "claim": "A new night session runs 9:00 pm-4:00 am ET alongside the existing 4:00 am-8:00 pm day session.",
+        "verdict": "confirmed",
+        "evidence": "The approval order describes a Day Session from 4:00 a.m. to 8:00 p.m. ET and a Night Session 'which will commence at 9:00 p.m. ET and end at 4:00 a.m. ET the next calendar day.' Note: Nasdaq's 23/5 hub page now describes the new session as 9:00 pm-3:55 am ET (see open questions); SR-NASDAQ-2026-047 adds a momentary Night-to-Day handoff."
+      },
+      {
+        "claim": "One-hour pause from 8-9 pm.",
+        "verdict": "confirmed",
+        "evidence": "Approval order: 'between 8:00 p.m. and 9:00 p.m. ET on each weekday, the Exchange will pause trading on its market to conduct maintenance, testing, and to process those corporate actions'."
+      },
+      {
+        "claim": "Launch is targeted for Sunday, Dec 6, 2026, subject to SIP and industry readiness.",
+        "verdict": "confirmed",
+        "evidence": "Still current as of Dec 2, 2026: Nasdaq's 23/5 hub says the transition is expected Sunday, December 6, 2026, pending SIP readiness and any applicable SEC rule changes; SR-NASDAQ-2026-100 (FR Nov 27, 2026) and SR-NASDAQ-2026-102 (FR Nov 27, 2026) are keyed to commencement of 23/5 Trading on December 6, 2026. The approval order bars Night Session operation until the Equity Data Plans are ready and Nasdaq files a 'Night Session Proposed Rule Change'. Dec 6, 2026 is a Sunday."
+      },
+      {
+        "claim": "Overnight sessions were also approved for NYSE Arca, Cboe EDGX and MEMX.",
+        "verdict": "confirmed",
+        "evidence": "Cboe EDGX: accelerated approval May 29, 2026 (SR-CboeEDGX-2026-019). NYSE Arca: 22/5 approval Feb 11, 2025 (SR-NYSEARCA-2024-89), amended by immediately effective SR-NYSEARCA-2026-53 (May 2026) to add an overnight session keyed to the Dec 6, 2026 industry launch. MEMX: 23/5 rules adopted by an immediately effective 'non-controversial' filing (SR-MEMX-2026-28, filed Aug 28, 2026), not by an SEC approval order; 'approved' is loose wording for MEMX and the NYSE Arca approval dates from 2025, not 2026."
+      },
+      {
+        "claim": "An amended trading-halt rule for corporate actions (splits, ticker/CUSIP changes, mergers) takes effect with 23/5.",
+        "verdict": "confirmed",
+        "evidence": "SR-NASDAQ-2026-057 (filed June 29, 2026) was superseded by SR-NASDAQ-2026-100 (filed Nov 16, 2026), designated operative December 6, 2026; it mandates Regulatory Halts for nine categories including symbol and CUSIP changes, forward/reverse splits, de-SPACs, spin-offs and mergers, resuming via the Halt Cross at 8:00 a.m. ET."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "The approval order requires Nasdaq to file a 'Night Session Proposed Rule Change' confirming SIP readiness before the Night Session starts; no such filing was found in the Federal Register or its public-inspection list through Dec 2, 2026. Re-check on/after Dec 6, 2026 that the launch actually occurred.",
+      "Nasdaq's 23/5 hub states the new session runs 9:00 pm-3:55 am ET, whereas the approved rule defines the Night Session as 9:00 pm-4:00 am ET; confirm the operational end time (possibly the SR-NASDAQ-2026-047 handoff).",
+      "'effective' date is the scheduled launch/operative date (Dec 6, 2026), conditional on SIP readiness; it is not yet in effect.",
+      "Nasdaq Listing Center rule-filings pages returned HTTP 403 to automated requests, so exchange-hosted filing PDFs were not read; the Federal Register copies were used."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nasdaq-mvls-5mm",
+    "body": "Nasdaq",
+    "title": "Nasdaq $5 million Market Value of Listed Securities continued-listing requirement (Rules 5450(a)(3), 5550(a)(6))",
+    "file_numbers": [
+      "SR-NASDAQ-2026-004",
+      "Release No. 34-104688",
+      "Release No. 34-104968",
+      "Release No. 34-105333",
+      "Release No. 34-105747",
+      "Release No. 34-105971",
+      "Release No. 34-106338",
+      "SR-NASDAQ-2026-081",
+      "Release No. 34-106594"
+    ],
+    "status": "stayed",
+    "dates": {
+      "filed": "2026-01-13",
+      "fr_publication": "2026-01-29",
+      "comment_deadline": "2026-02-19",
+      "approval": "2026-07-22",
+      "effective": null,
+      "compliance": null
+    },
+    "substance": "Nasdaq would require Global, Global Select and Capital Market companies to keep MVLS of at least $5 million; a company below that level for 30 consecutive business days would get an immediate Staff Delisting Determination with no cure period, and a hearing request would not keep the stock trading on Nasdaq. The Hearings Panel could reverse an erroneous determination or give up to 180 days to show the company meets all initial listing standards. Staff approved the rule on July 22, 2026, but notices of intent to petition on July 29 triggered an automatic stay, the Commission granted review on September 11, 2026 and kept the stay, and Nasdaq has since provided (SR-NASDAQ-2026-081) that the 30-day count starts only the business day after the stay ends.",
+    "pipe_impact": "If reinstated, sub-$5mm Nasdaq issuers (the core of the ELOC, toxic-convert and small registered-direct market) would face suspension after 30 business days with no cure period, making MVLS a hard covenant that financing size, timing and use of proceeds must protect, and pushing failed issuers to OTC where S-3 baby-shelf access and exchange-listed deal structures fall away.",
+    "impact_tags": [
+      "delisting risk",
+      "deal structure",
+      "registration/shelf access"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/07/27/2026-15060/self-regulatory-organizations-the-nasdaq-stock-market-llc-order-granting-approval-of-a-proposed-rule",
+        "title": "Nasdaq; Order Granting Approval of a Proposed Rule Change, as Modified by Amendment No. 1, To Adopt a New Continued Listing Requirement (Release No. 34-105971; SR-NASDAQ-2026-004; 91 FR 46995)",
+        "publisher": "Federal Register / SEC (Division of Trading and Markets, delegated authority)",
+        "date": "2026-07-27",
+        "supporting_quote": "the Hearings Panel may grant an exception for a period not to exceed 180 days from the Staff Delisting Determination for the company to demonstrate that it meets all requirements for initial listing"
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/09/15/2026-18878/in-the-matter-of-the-nasdaq-stock-market-llc-order-granting-petitions-for-review-and-scheduling",
+        "title": "In the Matter of The Nasdaq Stock Market LLC; Order Granting Petitions for Review and Scheduling Filing of Statements (Release No. 34-106338; SR-NASDAQ-2026-004; 91 FR 58499)",
+        "publisher": "Federal Register / SEC (by the Commission)",
+        "date": "2026-09-15",
+        "supporting_quote": "It is further ordered that the Approval Order shall remain stayed pending further order of the Commission."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/10/08/2026-20596/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
+        "title": "Nasdaq; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Modify the Operative Date of SR-Nasdaq-2026-004 (Release No. 34-106594; SR-NASDAQ-2026-081; 91 FR 64442)",
+        "publisher": "Federal Register / SEC",
+        "date": "2026-10-08",
+        "supporting_quote": "As revised, the rule will become operative upon termination of the Stay and the first business day that Nasdaq will consider towards determining whether a company is non-compliant"
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23528/self-regulatory-organizations-nyse-american-llc-order-approving-a-proposed-rule-change-to-amend",
+        "title": "NYSE American; Order Approving a Proposed Rule Change To Amend Sections 1003 and 1009 (Release No. 34-106893), footnote describing the Nasdaq MVLS order",
+        "publisher": "Federal Register / SEC (by the Commission)",
+        "date": "2026-11-19",
+        "supporting_quote": "(proposal pending before the Commission pursuant to petitions for review)"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "url": "https://tax.thomsonreuters.com/news/sec-stays-controversial-nasdaq-5-million-listing-rule-pending-review/",
+        "title": "SEC stays controversial Nasdaq $5 million listing rule pending review (Thomson Reuters)"
+      }
+    ],
+    "seed_baseline_check": [
+      {
+        "claim": "Approved by the Division of Trading and Markets on July 22, 2026.",
+        "verdict": "confirmed",
+        "evidence": "Approval order dated July 22, 2026, Release No. 34-105971, issued 'pursuant to delegated authority'; published 91 FR 46995 (July 27, 2026)."
+      },
+      {
+        "claim": "Automatically stayed July 29, 2026.",
+        "verdict": "confirmed",
+        "evidence": "Commission order (Release No. 34-106338): SPCC and Cemtrex filed notices of intention to petition on July 29, 2026, and under Rule 431(e) such notice 'results in an automatic stay of the action by delegated authority until the Commission orders otherwise.' SR-NASDAQ-2026-081 also dates the Automatic Stay to July 29, 2026."
+      },
+      {
+        "claim": "The Commission granted petitions for review.",
+        "verdict": "confirmed",
+        "evidence": "Order dated September 11, 2026 (FR Sept 15, 2026) granted the SPCC and Cemtrex petitions, set an October 6, 2026 deadline for statements, and ordered the Approval Order to remain stayed."
+      },
+      {
+        "claim": "The rule is not effective pending a Commission order.",
+        "verdict": "confirmed",
+        "evidence": "No Commission order on the merits was found in the Federal Register (searched through the Dec 1-2, 2026 issues and the public-inspection list). The Commission's Nov 13, 2026 NYSE American order still describes the Nasdaq rule as pending before the Commission on petitions for review. SR-NASDAQ-2026-081 makes the rule operative only on termination of the stay, with no credit for days between July 22 and the end of the stay."
+      },
+      {
+        "claim": "As drafted: 30 consecutive business days below $5mm leads to immediate suspension.",
+        "verdict": "confirmed",
+        "evidence": "Approval order: Staff Delisting Determination makes securities immediately subject to suspension and delisting when a company fails the $5 million MVLS requirement 'for a period of 30 consecutive business days'; no cure or compliance period under Rule 5810(c)(3)(C)."
+      },
+      {
+        "claim": "An appeal does not stay the suspension.",
+        "verdict": "confirmed",
+        "evidence": "Amended Rule 5815(a)(1)(B)(ii)f.: 'a timely request for a hearing will not stay the suspension of the securities from trading pending the issuance of a written Hearings Panel decision' for MVLS-based determinations."
+      },
+      {
+        "claim": "The Hearings Panel may grant up to 180 days to meet initial listing standards.",
+        "verdict": "confirmed",
+        "evidence": "New Rule 5815(c)(1)(I) (Amendment No. 1): exception not to exceed 180 days from the Staff Delisting Determination to demonstrate the company meets all initial listing requirements."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "No Commission decision has been located; www.sec.gov could not be checked from this environment, so a Commission order issued but not yet published in the Federal Register cannot be ruled out.",
+      "Timing of the Commission's ruling is unknown; written statements were due October 6, 2026."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nyseamer-mktcap-5mm",
+    "body": "NYSE American",
+    "title": "NYSE American $5 million minimum average market capitalization continued-listing standard (Company Guide Sec. 1003(b)(i)(D), 1009)",
+    "file_numbers": [
+      "SR-NYSEAMER-2026-17",
+      "Release No. 34-105036",
+      "Release No. 34-105334",
+      "Release No. 34-105597",
+      "Release No. 34-106348",
+      "Release No. 34-106893"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": "2026-03-06",
+      "fr_publication": "2026-03-20",
+      "comment_deadline": "2026-04-10",
+      "approval": "2026-11-13",
+      "effective": "2026-11-13",
+      "compliance": null
+    },
+    "substance": "NYSE American added a requirement that a listed common stock's average market capitalization over any consecutive 30 trading-day window stay at or above $5 million. Falling below triggers an immediate trading suspension and the start of delisting proceedings, with no Section 1009 plan or cure period, although the issuer keeps its right to appeal. The Commission itself approved the rule on November 13, 2026 after instituting proceedings, and the exchange said it would take effect as soon as it was approved.",
+    "pipe_impact": "Micro-cap NYSE American issuers that fund themselves through PIPEs, ELOCs and converts now face a hard $5mm average-market-cap floor with no cure window, so dilutive financings that depress the 30-day average can directly trigger suspension. Loss of listing would also end S-3 baby-shelf eligibility and exchange-listed deal structures.",
+    "impact_tags": [
+      "delisting risk",
+      "deal structure",
+      "registration/shelf access"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23528/self-regulatory-organizations-nyse-american-llc-order-approving-a-proposed-rule-change-to-amend",
+        "title": "NYSE American; Order Approving a Proposed Rule Change To Amend Sections 1003 and 1009 of the NYSE American Company Guide (Release No. 34-106893; SR-NYSEAMER-2026-17; 91 FR 74642)",
+        "publisher": "Federal Register / SEC (by the Commission)",
+        "date": "2026-11-19",
+        "supporting_quote": "The Exchange states that the proposal would become effective immediately upon Commission approval."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/03/20/2026-05481/self-regulatory-organizations-nyse-american-llc-notice-of-filing-of-proposed-change-to-amend-section",
+        "title": "NYSE American; Notice of Filing of Proposed Change To Amend Section 1003 of the NYSE American Company Guide (Release No. 34-105036; SR-NYSEAMER-2026-17; 91 FR 13645)",
+        "publisher": "Federal Register / SEC",
+        "date": "2026-03-20",
+        "supporting_quote": "The Exchange proposes that the aforementioned minimum market capitalization standard would become effective immediately upon Commission approval of this proposal."
+      }
+    ],
+    "secondary_sources": [
+      {
+        "url": "https://www.gtlaw.com/de/insights/2026/11/sec-approves-nyse-americans-new-5-million-market-capitalization-continued-listing-standard",
+        "title": "SEC Approves NYSE American's New $5 Million Market Capitalization Continued Listing Standard (Greenberg Traurig, Nov 19, 2026)"
+      },
+      {
+        "url": "https://www.manatt.com/insights/newsletters/client-alert/sec-approves-nyse-american-5m-minimum-market-capitalization-continued-listing-standard",
+        "title": "SEC Approves NYSE American $5M Minimum Market Capitalization Continued Listing Standard (Manatt, Nov 18, 2026)"
+      }
+    ],
+    "seed_baseline_check": [
+      {
+        "claim": "SEC approved Nov 13, 2026.",
+        "verdict": "confirmed",
+        "evidence": "Order dated November 13, 2026 (Release No. 34-106893), signed 'By the Commission' (not delegated authority, so no Rule 431 automatic stay applies); published 91 FR 74642 on Nov 19, 2026."
+      },
+      {
+        "claim": "Test is a 30-trading-day average.",
+        "verdict": "confirmed",
+        "evidence": "New Sec. 1003(b)(i)(D): average market capitalization over a consecutive 30 trading-day period of less than $5 million."
+      },
+      {
+        "claim": "Immediate suspension and delisting proceedings.",
+        "verdict": "confirmed",
+        "evidence": "Order: 'the Exchange will immediately suspend trading and commence delisting proceedings with respect to such security'; issuers below the standard are not eligible for Sec. 1009 compliance procedures but retain appeal rights."
+      },
+      {
+        "claim": "Effective date (to verify).",
+        "verdict": "confirmed",
+        "evidence": "Both the March 2026 notice and the approval order state the standard takes effect immediately upon Commission approval, i.e., November 13, 2026. One law-firm alert (Manatt) gives Monday, November 16, 2026; no primary source for Nov 16 was found."
+      },
+      {
+        "claim": "Whether trading days before approval count toward the 30-day average (to verify).",
+        "verdict": "unverified",
+        "evidence": "Neither the notice (91 FR 13645) nor the approval order (91 FR 74642) addresses a look-back or transition; Greenberg Traurig's alert likewise says the rule and order do not expressly address it. No NYSE American implementation guidance was located (NYSE rule-filings page is script-rendered and could not be read)."
+      }
+    ],
+    "verification": "partially_verified",
+    "open_questions": [
+      "Do trading days before Nov 13, 2026 count toward the first 30-trading-day average? Not addressed in the notice or order; confirm with NYSE American staff or an exchange information memo.",
+      "Effective date: primary sources say immediately upon approval (Nov 13, 2026); a Manatt alert says Nov 16, 2026. Reconcile against any NYSE American notice."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nyse-nyseamer-min-price-025",
+    "body": "NYSE; NYSE American",
+    "title": "NYSE and NYSE American $0.25 Minimum Trading Price (immediate suspension if closing price below $0.25 on any trading day)",
+    "file_numbers": [
+      "SR-NYSE-2025-43",
+      "Release No. 34-104385",
+      "Release No. 34-106133",
+      "SR-NYSEAMER-2025-72",
+      "Release No. 34-104386",
+      "Release No. 34-106134"
+    ],
+    "status": "approved",
+    "dates": {
+      "filed": "2025-12-03",
+      "fr_publication": "2025-12-17",
+      "comment_deadline": "2026-01-07",
+      "approval": "2026-08-14",
+      "effective": "2027-07-01",
+      "compliance": null
+    },
+    "substance": "NYSE (Listed Company Manual Sec. 802.01C) and NYSE American (Company Guide Sec. 1003(f)(v)) will immediately suspend trading and start delisting proceedings in any security whose closing price is below $0.25 on a single trading day, with no cure or compliance period but with appeal rights preserved. The Commission approved both filings on an accelerated basis on August 14, 2026, after the exchanges amended them to push the start date from October 1, 2026 to July 1, 2027 so issuers have time to do reverse splits.",
+    "pipe_impact": "From July 1, 2027, one close under $0.25 ends an NYSE or NYSE American listing, so variable-price converts, resets and ELOC draws that can drive the price toward that level carry a hard delisting tail. Issuers will need reverse-split authority in hand (shareholder approval) and financing terms that avoid sub-$0.25 pricing.",
+    "impact_tags": [
+      "delisting risk",
+      "pricing mechanics",
+      "deal structure",
+      "shareholder approval"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/08/18/2026-16831/self-regulatory-organizations-new-york-stock-exchange-llc-notice-of-filing-of-amendment-no-2-and",
+        "title": "NYSE; Notice of Filing of Amendment No. 2 and Order Granting Accelerated Approval ... To Amend Section 802.01C of the NYSE Listed Company Manual (Release No. 34-106133; SR-NYSE-2025-43; 91 FR 53458)",
+        "publisher": "Federal Register / SEC (by the Commission)",
+        "date": "2026-08-18",
+        "supporting_quote": "the Commission finds that the proposed effective date of July 1, 2027 is appropriate and consistent with the requirements of the Act"
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/08/18/2026-16830/self-regulatory-organizations-nyse-american-llc-notice-of-filing-of-amendment-no-4-and-order",
+        "title": "NYSE American; Notice of Filing of Amendment No. 4 and Order Granting Accelerated Approval ... To Amend Section 1003 of the NYSE American Company Guide (Release No. 34-106134; SR-NYSEAMER-2025-72; 91 FR 53436)",
+        "publisher": "Federal Register / SEC (by the Commission)",
+        "date": "2026-08-18",
+        "supporting_quote": "The Exchange proposes that these changes will be effective on July 1, 2027."
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "Immediate suspension if the close is below $0.25 on any trading day (NYSE and NYSE American).",
+        "verdict": "confirmed",
+        "evidence": "Both orders: if a security's closing price per share is less than $0.25 'on any trading day, the Exchange shall immediately suspend trading and commence delisting proceedings'; no cure procedures; appeal rights retained."
+      },
+      {
+        "claim": "Approved.",
+        "verdict": "confirmed",
+        "evidence": "Both approved August 14, 2026 on an accelerated basis 'By the Commission' (NYSE: Release No. 34-106133; NYSE American: Release No. 34-106134); both published Aug 18, 2026."
+      },
+      {
+        "claim": "Effective July 1, 2027.",
+        "verdict": "confirmed",
+        "evidence": "NYSE Amendment No. 2 and NYSE American Amendment No. 4 moved the effective date from October 1, 2026 to July 1, 2027; the Commission found the July 1, 2027 date appropriate."
+      }
+    ],
+    "verification": "verified",
+    "open_questions": [
+      "Watch for any further amendment that moves the July 1, 2027 effective date; none found in the Federal Register through Dec 2, 2026.",
+      "The FR text of the NYSE American companion approval cites the NYSE order as Release '10633'; the NYSE order itself is Release No. 34-106133 (typo in the citing document)."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nasdaq-bid-price-2025",
+    "body": "Nasdaq",
+    "title": "Nasdaq minimum bid price compliance-period and appeal changes (SR-NASDAQ-2024-045) and related reverse-split / $0.10 rules",
+    "file_numbers": [
+      "SR-NASDAQ-2024-045",
+      "Release No. 34-100767",
+      "Release No. 34-101662",
+      "Release No. 34-102245",
+      "SR-NASDAQ-2020-001",
+      "Release No. 34-88716",
+      "SR-NASDAQ-2020-024",
+      "Release No. 34-88868",
+      "SR-NASDAQ-2024-029",
+      "Release No. 34-101271"
+    ],
+    "status": "effective",
+    "dates": {
+      "filed": "2024-08-06",
+      "fr_publication": "2024-08-23",
+      "comment_deadline": "2024-09-13",
+      "approval": "2025-01-17",
+      "effective": "2025-01-17",
+      "compliance": null
+    },
+    "substance": "SR-NASDAQ-2024-045 (approved January 17, 2025) did two things: a company that falls below $1.00 within one year after any reverse split gets no compliance period and goes straight to a Delisting Determination, and a company that used the second 180-day compliance period (360 days in total) and still failed is suspended while its Hearings Panel appeal is pending, trading OTC in the meantime. Two other rules on the list are older: since SR-NASDAQ-2020-001 (approved April 2020, applied to deficiency notices from September 1, 2020), a closing bid of $0.10 or less for ten consecutive trading days during a compliance period ends that period, and reverse splits totalling 250-to-1 or more over two years remove eligibility for any compliance period.",
+    "pipe_impact": "Serial reverse-split issuers lose the 180-day runway after a recent split, so reset-heavy converts and ELOC programs that push price under $1 can move a company straight into delisting. Investors relying on a long cure period or on continued trading during a hearing now face OTC suspension risk sooner.",
+    "impact_tags": [
+      "delisting risk",
+      "shareholder approval",
+      "deal structure",
+      "registration/shelf access"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2025/01/23/2025-01621/self-regulatory-organizations-the-nasdaq-stock-market-llc-order-granting-approval-of-a-proposed-rule",
+        "title": "Nasdaq; Order Granting Approval of a Proposed Rule Change To Modify the Application of the Minimum Bid Price Compliance Periods and the Delisting Appeals Process for Bid Price Non-Compliance in Listing Rules 5810 and 5815 Under Certain Circumstances (Release No. 34-102245; SR-NASDAQ-2024-045; 90 FR 8081)",
+        "publisher": "Federal Register / SEC (Division of Trading and Markets, delegated authority)",
+        "date": "2025-01-23",
+        "supporting_quote": "the company has effected a reverse stock split over the prior one-year period, then the company shall not be eligible for any compliance period"
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2020/04/27/2020-08814/self-regulatory-organizations-the-nasdaq-stock-market-llc-order-approving-a-proposed-rule-change-to",
+        "title": "Nasdaq; Order Approving a Proposed Rule Change To Modify the Delisting Process for Securities With a Bid Price at or Below $0.10 and for Securities That Have Had One or More Reverse Stock Splits With a Cumulative Ratio of 250 Shares or More to One Over the Prior Two-Year Period (Release No. 34-88716; SR-NASDAQ-2020-001; 85 FR 23393)",
+        "publisher": "Federal Register / SEC",
+        "date": "2020-04-27",
+        "supporting_quote": "will immediately receive a Staff Delisting Determination if the security has a closing bid price of $0.10 or less for a period of ten consecutive trading days"
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2020/05/20/2020-10812/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
+        "title": "Nasdaq; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Modify the Implementation Date for a Recent Rule Change ... (Release No. 34-88868; SR-NASDAQ-2020-024; 85 FR 30775)",
+        "publisher": "Federal Register / SEC",
+        "date": "2020-05-20",
+        "supporting_quote": "Nasdaq will implement these rule changes for companies that first receive notification of noncompliance with the bid price requirement on or after September 1, 2020."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/07/27/2026-15060/self-regulatory-organizations-the-nasdaq-stock-market-llc-order-granting-approval-of-a-proposed-rule",
+        "title": "Nasdaq MVLS approval order (Release No. 34-105971), footnote describing current Rule 5810(c)(3)(A)",
+        "publisher": "Federal Register / SEC",
+        "date": "2026-07-27",
+        "supporting_quote": "has effected a reverse stock split over the prior one-year period; or has effected one or more reverse stock splits"
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "All four listed pieces are bid-price changes in force since January 2025 (SR-NASDAQ-2024-045 and related).",
+        "verdict": "contradicted",
+        "evidence": "Only the one-year reverse-split rule and the hearing-stay change come from SR-NASDAQ-2024-045 (approved Jan 17, 2025). The 250:1 two-year cumulative reverse-split limit and the $0.10 rule come from SR-NASDAQ-2020-001 (approved Apr 21, 2020), applied to deficiency notices from Sept 1, 2020 under SR-NASDAQ-2020-024."
+      },
+      {
+        "claim": "No compliance period if a reverse split occurred within the prior year.",
+        "verdict": "confirmed",
+        "evidence": "SR-NASDAQ-2024-045 amended Rule 5810(c)(3)(A)(iv): if the company 'has effected a reverse stock split over the prior one-year period, then the company shall not be eligible for any compliance period'; applies even if the company was compliant when it split."
+      },
+      {
+        "claim": "Cumulative reverse-split ratio limit over 2 years.",
+        "verdict": "confirmed",
+        "evidence": "Rule 5810(c)(3)(A)(iv): one or more reverse splits with a cumulative ratio of 250 shares or more to one over the prior two years means no compliance period and a Delisting Determination. In force, but adopted in 2020 (SR-NASDAQ-2020-001), not January 2025."
+      },
+      {
+        "claim": "After 360 days of non-compliance, a hearing request no longer stays suspension.",
+        "verdict": "confirmed",
+        "evidence": "New Rule 5815(a)(1)(B)(ii)d.: a hearing request does not stay suspension where the company was afforded the second 180-day compliance period (360 days total) and failed to regain compliance; the Panel may still grant up to 180 days, with the stock trading OTC meanwhile."
+      },
+      {
+        "claim": "<= $0.10 for 10 consecutive business days leads to a delisting determination.",
+        "verdict": "confirmed",
+        "evidence": "Rule 5810(c)(3)(A)(iii): closing bid of $0.10 or less for ten consecutive trading days (rule text says trading days) during any bid-price compliance period triggers a Staff Delisting Determination. Adopted by SR-NASDAQ-2020-001 (2020), not January 2025."
+      }
+    ],
+    "verification": "partially_verified",
+    "open_questions": [
+      "The SR-NASDAQ-2024-045 order states no separate operative date; 'effective' is recorded as the approval date (Jan 17, 2025). The July 2026 Commission order describes the one-year rule as current Rule 5810(c)(3)(A), but Nasdaq's own implementation notice was not read (Listing Center blocked automated access).",
+      "Related SR-NASDAQ-2024-029 (approved Oct 7, 2024; 89 FR 82652) also limits compliance periods when a cure action such as a reverse split causes another deficiency. Should it be tracked as its own reg item?"
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nasdaq-im-5101-4",
+    "body": "Nasdaq",
+    "title": "Nasdaq IM-5101-4: discretionary delisting after an SEC Section 12(k) trading suspension tied to potential manipulation",
+    "file_numbers": [
+      "SR-NASDAQ-2026-009",
+      "Release No. 34-104917",
+      "Release No. 34-105252",
+      "Release No. 34-105603"
+    ],
+    "status": "approved",
+    "dates": {
+      "filed": "2026-02-20",
+      "fr_publication": "2026-03-06",
+      "comment_deadline": "2026-03-27",
+      "approval": "2026-06-03",
+      "effective": null,
+      "compliance": null
+    },
+    "substance": "IM-5101-4 lets Nasdaq use its Rule 5101 discretion to delist a security when trading looked manipulative and the SEC has imposed a temporary Section 12(k) trading suspension, even if the company meets every numeric listing standard. Nasdaq decides case by case, weighing factors such as where the company is located and the advisers it has used (auditors, underwriters, law firms, brokers, clearing firms). The Division of Trading and Markets approved it, as amended, on an accelerated basis on June 3, 2026.",
+    "pipe_impact": "Issuers hit by an SEC 12(k) suspension, often small-cap and offshore names with concentrated placements, now face delisting even while compliant, which raises the risk for investors in their PIPEs and converts. Because the adviser factors explicitly cover underwriters and placement agents, the identity of the deal team becomes a listing-risk input.",
+    "impact_tags": [
+      "delisting risk",
+      "deal structure"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.federalregister.gov/documents/2026/06/08/2026-11379/self-regulatory-organizations-the-nasdaq-stock-market-llc-noticing-of-filing-of-amendment-no-1-and",
+        "title": "Nasdaq; Noticing of Filing of Amendment No. 1 and Order Granting Accelerated Approval ... To Adopt Listing Rule IM-5101-4 (Release No. 34-105603; SR-NASDAQ-2026-009; 91 FR 34675)",
+        "publisher": "Federal Register / SEC (Division of Trading and Markets, delegated authority)",
+        "date": "2026-06-08",
+        "supporting_quote": "the Exchange may exercise its authority under Nasdaq Rule 5101 to delist the security when it determines that doing so is necessary to protect investors."
+      },
+      {
+        "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23528/self-regulatory-organizations-nyse-american-llc-order-approving-a-proposed-rule-change-to-amend",
+        "title": "NYSE American; Order Approving ... Sections 1003 and 1009 (Release No. 34-106893), footnote 31 citing the IM-5101-4 approval",
+        "publisher": "Federal Register / SEC (by the Commission)",
+        "date": "2026-11-19",
+        "supporting_quote": "105603 (Jun. 3, 2026), 91 FR 34675 (Jun. 8, 2026) (SR-NASDAQ-2026-009)"
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "IM-5101-4 permits discretionary delisting after an SEC 12(k) trading suspension where trading suggests manipulation.",
+        "verdict": "confirmed",
+        "evidence": "Approval order: where a security shows trading activity indicative of potential manipulation and the Commission has imposed a Section 12(k) suspension, Nasdaq may delist under Rule 5101 even if all listing standards are met."
+      },
+      {
+        "claim": "Approved June 2026.",
+        "verdict": "confirmed",
+        "evidence": "Accelerated approval dated June 3, 2026 (Release No. 34-105603) by the Division of Trading and Markets under delegated authority; published 91 FR 34675 on June 8, 2026. Filed Feb 20, 2026; notice 91 FR 11104 (Mar 6, 2026)."
+      }
+    ],
+    "verification": "partially_verified",
+    "open_questions": [
+      "The approval order states no operative date. No petition for review or stay was found in the Federal Register, and the Commission's Nov 13, 2026 NYSE American order cites the IM-5101-4 approval without noting any pending review (unlike the MVLS rule), but whether the rule is in force was not confirmed against the Nasdaq rulebook (Listing Center blocked automated access).",
+      "Approval was by delegated authority; confirm that no notice of intention to petition (Rule 430) was filed within the window after June 3, 2026."
+    ],
+    "last_verified_at": "2026-12-02"
+  }
+]

@@ -37,7 +37,8 @@ by automated client (alternative noted) · ✋ manual / connector, not probeable
 | Source | Method | Status | Notes |
 |---|---|---|---|
 | SEC SRO rule filings, proposed/final rules, releases, trading suspensions | Web on www.sec.gov | ⛔ | Same User-Agent block as §1. |
-| Federal Register API | JSON API | ✅ | One probe with a filtered query returned 403 during testing and the plain query then returned 200; the client will throttle to 1 req/s and retry. |
+| Federal Register API | JSON API | ✅ | Search and document metadata work (`/api/v1/documents...`). One filtered query returned 403 once; the client throttles to 1 req/s and retries. |
+| Federal Register full-text pages | `federalregister.gov/documents/full_text/...` | ❌ "Request Access" page for automated clients (2026-12-02) | Use **GovInfo** for document text: `govinfo.gov/content/pkg/FR-<date>/html/<doc number>.htm` (✅, verified 2026-12-02). |
 | FINRA regulatory notices | Web | ✅ | |
 | DTCC important notices | Web | ✅ | |
 
