@@ -508,6 +508,7 @@
     ],
     "verification": "partially_verified",
     "open_questions": [
+      "The <= $0.10 trigger was amended by SR-NASDAQ-2025-065 (approved Dec 5, 2025): it now applies regardless of any compliance period, counts ten consecutive business days, and suspends immediately. See item nasdaq-low-price-0-10-2025.",
       "The SR-NASDAQ-2024-045 order states no separate operative date; 'effective' is recorded as the approval date (Jan 17, 2025). The July 2026 Commission order describes the one-year rule as current Rule 5810(c)(3)(A), but Nasdaq's own implementation notice was not read (Listing Center blocked automated access).",
       "Related SR-NASDAQ-2024-029 (approved Oct 7, 2024; 89 FR 82652) also limits compliance periods when a cure action such as a reverse split causes another deficiency. Should it be tracked as its own reg item?"
     ],
@@ -571,6 +572,59 @@
     "open_questions": [
       "The approval order states no operative date. No petition for review or stay was found in the Federal Register, and the Commission's Nov 13, 2026 NYSE American order cites the IM-5101-4 approval without noting any pending review (unlike the MVLS rule), but whether the rule is in force was not confirmed against the Nasdaq rulebook (Listing Center blocked automated access).",
       "Approval was by delegated authority; confirm that no notice of intention to petition (Rule 430) was filed within the window after June 3, 2026."
+    ],
+    "last_verified_at": "2026-12-02"
+  },
+  {
+    "item_id": "nasdaq-low-price-0-10-2025",
+    "body": "Nasdaq",
+    "title": "Low Price Requirement ($0.10) applies regardless of compliance period; immediate suspension",
+    "file_numbers": [
+      "SR-NASDAQ-2025-065",
+      "Release No. 34-104318"
+    ],
+    "status": "approved",
+    "dates": {
+      "filed": "2025-08-22",
+      "fr_publication": "2025-12-10",
+      "comment_deadline": null,
+      "approval": "2025-12-05",
+      "effective": null,
+      "compliance": null
+    },
+    "substance": "Nasdaq changed its $0.10 low-price rule so that ten consecutive business days with a closing bid at or below $0.10 triggers a Staff Delisting Determination whether or not the company is already in a bid-price compliance period. The security is suspended from trading immediately.",
+    "pipe_impact": "Issuers whose price collapses below $0.10 lose the 180-day bid-price cure window, which shortens the time to complete a reverse split or financing and raises delisting risk for deep-discount issuers.",
+    "impact_tags": [
+      "delisting risk",
+      "pricing mechanics"
+    ],
+    "primary_sources": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-10/html/2025-22398.htm",
+        "title": "Order Granting Accelerated Approval of SR-NASDAQ-2025-065, as Modified by Amendment No. 1",
+        "publisher": "Federal Register via GovInfo",
+        "date": "2025-12-10",
+        "supporting_quote": "a failure to meet the continued listing requirement for minimum bid price shall be determined to exist if a company's security has a closing bid price of $0.10 or less for ten consecutive business days, regardless of whether the company is under any compliance"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-10/html/2025-22398.htm",
+        "title": "Same order: operative date",
+        "publisher": "Federal Register via GovInfo",
+        "date": "2025-12-10",
+        "supporting_quote": "operative 45 days after Commission approval"
+      }
+    ],
+    "secondary_sources": [],
+    "seed_baseline_check": [
+      {
+        "claim": "<= $0.10 for 10 consecutive business days -> delisting determination (SPEC §12.3)",
+        "verdict": "confirmed",
+        "evidence": "Amended rule text uses ten consecutive business days and now applies outside a compliance period."
+      }
+    ],
+    "verification": "partially_verified",
+    "open_questions": [
+      "Calendar operative date not stated (45 days after Dec 5, 2025 approval; Jan 19, 2026 by count)."
     ],
     "last_verified_at": "2026-12-02"
   }

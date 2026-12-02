@@ -19,11 +19,11 @@ recorded here with its date and reason. Newest first.
 
 ## 2026-12-02: build decisions while Phase 1 waits on the SEC User-Agent
 
-- **D-021 SPEC §12.3 baseline vs verified status.** The baseline stays in SPEC.md as written; the
+- **D-023 SPEC §12.3 baseline vs verified status.** The baseline stays in SPEC.md as written; the
   verified status of each item lives in `reference/reg_items_*.json` (primary-source quotes, a verdict
   on each baseline claim, `last_verified_at`). Where they differ, the reference file wins. Corrections
   found on 2026-12-02: the 250:1 reverse-split limit and the ≤ $0.10 trigger date from
-  SR-NASDAQ-2020-001 (not 2025) and the trigger counts trading days; MEMX's overnight session was an
+  SR-NASDAQ-2020-001 (not 2025); the $0.10 trigger was then amended by SR-NASDAQ-2025-065 (approved Dec 5, 2025) to count ten consecutive business days whether or not a compliance period is running, with immediate suspension; MEMX's overnight session was an
   immediately effective filing; the EGC/filer-status proposal is dated May 19, 2026 (not May 5); TXSE
   primary listings are already live (first transfer Oct 8, 2026); DTC's tokenization service has been
   live since Oct 28, 2026. New item not in the baseline: the SEC's Sept 17, 2026 exemptive order on

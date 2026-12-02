@@ -83,7 +83,7 @@ text, Phase 2), `sha256`, `size_bytes`. Populated from Phase 1.
 | `config/lexicon.yaml` | Phrase-sweep lexicon (SPEC §5.2) and the forms swept |
 | `config/parties_seed.yaml` | Seed parties and discovery search terms (SPEC §8); terms marked `unverified` are search inputs only |
 | `reference/reg_items_*.json` | Regulatory tracker items (SPEC §12) with primary-source citations and a check of each seed-baseline claim |
-| `reference/listing_rules.json` | Continued-listing thresholds with rule citations and verbatim quotes (SPEC §11.2) |
+| `reference/listing_rules.json` | Continued-listing thresholds with rule citations and verbatim quotes (SPEC §11.2). One object per standard, exchange and tier; `operator`/`threshold` state the deficiency condition (D-022); `status` is effective / approved_not_effective / stayed / proposed; Nasdaq rows quote SEC orders, Listing Center FAQs or the Continued Listing Guide, not the rulebook (D-021). Checked by `tests/test_listing_rules.py`. |
 
 ## Phase 3 tables (migration 4)
 
