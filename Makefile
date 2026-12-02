@@ -2,7 +2,7 @@
 UV ?= uv
 RUN = $(UV) run --quiet python -m pipereport.cli
 
-.PHONY: setup test test-network probe phase0-test discover recall backfill daily qa league report cut freeze
+.PHONY: setup test test-network probe phase0-test discover recall snapshot backfill daily qa league report cut freeze
 
 setup:
 	$(UV) sync
@@ -25,6 +25,9 @@ discover:
 
 recall:
 	$(RUN) recall --month $(MONTH)
+
+snapshot:
+	$(RUN) snapshot
 
 # Later phases (they exit with "not built yet" until their phase lands)
 backfill:

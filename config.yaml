@@ -12,6 +12,9 @@ publisher:
 paths:
   data_dir: ./data              # overridden by env PIPES_DATA_DIR; raw data never goes in git
 
+storage:                        # DECISIONS D-015
+  data_repo: null               # private GitHub repo for Parquet snapshots; null until Brian approves creating it
+
 sec:
   # The User-Agent is read from env SEC_USER_AGENT ("<Org name> <contact email>").
   # www.sec.gov rejects any User-Agent without a contact email.
@@ -50,6 +53,18 @@ scope:
     micro: [50000000, 300000000]
     small: [300000000, 2000000000]
     large: [2000000000, null]
+
+metrics:
+  base_price:                   # SPEC §2.6; see src/pipereport/metrics/pricing.py
+    n_closes: 3
+    max_lookback_days: 10
+    dispersion_ratio_max: 1.25
+    extreme_move_pct: 0.30
+    low_volume_frac: 0.20
+  warrant_vol_window_days: 90   # realized vol window (trading days) ending at the base-price date
+  warrant_vol_cap: 1.5          # annualized vol cap for Black-Scholes
+  return_horizons: [1, 5, 30, 90]
+  benchmark_index: null         # FILL IN: Russell Microcap identifier in the market-data feed (to confirm with Brian)
 
 discovery:
   recall_target: 0.95

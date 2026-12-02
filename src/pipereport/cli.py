@@ -122,6 +122,24 @@ def cmd_recall(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_snapshot(args: argparse.Namespace) -> int:
+    from datetime import datetime, timezone
+
+    from .storage.snapshot import export_snapshot, publish
+    settings = load_settings()
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    out = settings.data_dir / "snapshots" / stamp
+    m = export_snapshot(settings.db_path, out, settings.repo_root)
+    print(f"snapshot {out}: {m['row_counts']}")
+    repo = settings.get("storage.data_repo")
+    if repo:
+        commit = publish(out, settings.data_dir / "snapshot_repo", repo, f"Snapshot {stamp} (code {m['code_commit']})")
+        print(f"published to {repo} at {commit}")
+    else:
+        print("storage.data_repo not configured: snapshot kept locally only")
+    return 0
+
+
 def cmd_not_built(args: argparse.Namespace) -> int:
     print(f"`{args.command}` is not built yet (arrives in {NOT_BUILT[args.command]}; see docs/SPEC.md §18).",
           file=sys.stderr)
@@ -145,6 +163,8 @@ def main(argv: list[str] | None = None) -> int:
     rc = sub.add_parser("recall", help="Phase 1 recall vs PrivateRaise for a month (YYYY-MM)")
     rc.add_argument("--month", required=True)
     rc.set_defaults(func=cmd_recall)
+    sub.add_parser("snapshot", help="export the database as Parquet and publish it to the data repo"
+                   ).set_defaults(func=cmd_snapshot)
     for name in NOT_BUILT:
         sp = sub.add_parser(name, help=f"not built yet ({NOT_BUILT[name]})")
         sp.add_argument("rest", nargs="*")
