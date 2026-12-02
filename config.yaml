@@ -4,7 +4,7 @@
 publisher:
   name: Clover Capital Advisors LLC
   short_name: Clover Capital
-  report_title: null            # FILL IN (working title: "Clover Capital Structured Equity Quarterly")
+  report_title: "Clover Capital Quarterly Micro and Small Cap PIPEs Report"
   source_line: "Source: SEC EDGAR filings; Clover Capital Advisors analysis"
   disclose_affiliation: false   # SPEC §19
   brand_assets_dir: null        # FILL IN; if none, propose a Clover identity in Phase 6
@@ -17,7 +17,9 @@ sec:
   # www.sec.gov rejects any User-Agent without a contact email.
   max_requests_per_second: 8    # SEC fair-access limit is 10/s; SPEC §4 caps us at 8
   burst: 1                      # smooth pacing: never more than 8 requests in any 1-second window
-  max_retries: 6
+  max_retries: 6                # transport errors and 5xx only
+  throttle_cooldown_seconds: 600  # on 429/403 throttling: pause ALL workers 10 min (SEC's block length), then resume
+  max_cooldowns_per_run: 3      # a 4th throttle in one run stops the run
   backoff_base_seconds: 1.0
   backoff_max_seconds: 120
   timeout_seconds: 30

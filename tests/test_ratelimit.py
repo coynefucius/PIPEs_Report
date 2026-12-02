@@ -81,3 +81,14 @@ def test_cross_process_budget_is_shared(tmp_path):
     assert stamps[-1] - stamps[0] >= 1.0
     for i, t in enumerate(stamps):
         assert sum(1 for u in stamps[i:] if u < t + 1.0) <= 11
+
+
+def test_cooldown_pauses_all_limiters_sharing_state(tmp_path):
+    clk = FakeClock()
+    a = RateLimiter(rate=8, state_path=tmp_path / "s.json", clock=clk, sleep=clk.sleep)
+    b = RateLimiter(rate=8, state_path=tmp_path / "s.json", clock=clk, sleep=clk.sleep)
+    a.acquire()
+    a.cooldown(600)
+    start = clk.t
+    b.acquire()  # a different worker must also wait out the cooldown
+    assert clk.t - start == pytest.approx(600)

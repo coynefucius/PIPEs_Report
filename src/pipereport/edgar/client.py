@@ -41,6 +41,10 @@ class UndeclaredUserAgentError(EdgarError):
     """SEC rejected (or would reject) the request because the User-Agent has no contact email."""
 
 
+class EdgarThrottledError(EdgarError):
+    """SEC kept throttling us after the configured number of cooldowns; stop the run."""
+
+
 class EdgarHTTPError(EdgarError):
     def __init__(self, url: str, status: int, detail: str = "") -> None:
         super().__init__(f"HTTP {status} for {url} {detail}".strip())
@@ -89,6 +93,7 @@ class EdgarClient:
                  raw_store: RawStore, *, max_retries: int = 6, backoff_base: float = 1.0,
                  backoff_max: float = 120.0, timeout: float = 30.0,
                  cache_ttl: dict[str, float] | None = None,
+                 throttle_cooldown: float = 600.0, max_cooldowns: int = 3,
                  fetch_log_dir: Path | None = None,
                  transport: httpx.BaseTransport | None = None,
                  sleep: Callable[[float], None] = time.sleep,
@@ -101,10 +106,12 @@ class EdgarClient:
         self.backoff_base = backoff_base
         self.backoff_max = backoff_max
         self.cache_ttl = cache_ttl or {}
+        self.throttle_cooldown = throttle_cooldown
+        self.max_cooldowns = max_cooldowns
         self.fetch_log_dir = fetch_log_dir
         self._sleep = sleep
         self._today = today
-        self.stats = {"network": 0, "cache_hits": 0, "raw_hits": 0, "retries": 0}
+        self.stats = {"network": 0, "cache_hits": 0, "raw_hits": 0, "retries": 0, "cooldowns": 0}
         self._client = httpx.Client(
             headers={"User-Agent": self.user_agent, "Accept-Encoding": "gzip, deflate"},
             timeout=timeout, follow_redirects=True, transport=transport,
@@ -124,6 +131,8 @@ class EdgarClient:
             backoff_max=float(sec.get("backoff_max_seconds", 120)),
             timeout=float(sec.get("timeout_seconds", 30)),
             cache_ttl={k: float(v) for k, v in (sec.get("cache_ttl_seconds") or {}).items()},
+            throttle_cooldown=float(sec.get("throttle_cooldown_seconds", 600)),
+            max_cooldowns=int(sec.get("max_cooldowns_per_run", 3)),
             fetch_log_dir=settings.logs_dir,
             **kwargs,
         )
@@ -183,12 +192,30 @@ class EdgarClient:
                 raise NotFoundError(url, status)
             if status == 403 and b"Undeclared Automated Tool" in resp.content:
                 raise UndeclaredUserAgentError(f"SEC rejected User-Agent {self.user_agent!r} for {url}")
-            # SEC answers 403 "Request Rate Threshold Exceeded" when throttling, so 403 is retryable.
-            if (status in RETRYABLE or status == 403) and attempt < self.max_retries:
+            if status in (403, 429):
+                # Throttled (SEC answers 403 "Request Rate Threshold Exceeded" or 429). Brian's rule:
+                # pause everything and wait out a full cooldown, never retry into the limit.
+                self._cooldown(url, status, resp.headers.get("retry-after"))
+                continue
+            if status in RETRYABLE and attempt < self.max_retries:
                 self._backoff(attempt, resp.headers.get("retry-after"))
                 attempt += 1
                 continue
             raise EdgarHTTPError(url, status, resp.text[:200].replace("\n", " "))
+
+    def _cooldown(self, url: str, status: int, retry_after: str | None) -> None:
+        if self.stats["cooldowns"] >= self.max_cooldowns:
+            raise EdgarThrottledError(
+                f"SEC throttled us (HTTP {status}) after {self.stats['cooldowns']} cooldowns; stopping. Last URL: {url}")
+        self.stats["cooldowns"] += 1
+        seconds = self.throttle_cooldown
+        try:
+            seconds = max(seconds, float(retry_after)) if retry_after else seconds
+        except ValueError:
+            pass
+        self._log(url, status, 0, time.time(), error=f"throttled: cooling down {seconds:.0f}s")
+        self.limiter.cooldown(seconds)  # every process sharing the bucket pauses
+        self.limiter.acquire(0)          # block here until the cooldown has passed
 
     def _backoff(self, attempt: int, retry_after: str | None) -> None:
         self.stats["retries"] += 1

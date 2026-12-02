@@ -11,14 +11,14 @@
 | Item | Value |
 |---|---|
 | Publisher / brand on the report | **Clover Capital Advisors LLC** ("Clover Capital") |
-| Report title | `[FILL IN; working title "Clover Capital Structured Equity Quarterly"]` |
-| SEC User-Agent (required by EDGAR) | `[FILL IN: "<Org name> <contact email>"]` |
-| Anthropic API key (extraction) | env `ANTHROPIC_API_KEY` |
-| PrivateRaise (The Deal) access | `[FILL IN: web login + CSV export / PIPE Daily emails in Gmail / both]` |
-| DilutionTracker access | `[FILL IN: web login]` (no documented public API, so use exports or a logged-in browser session) |
-| ListingTrack (formerly SPAC Track) access | `[FILL IN: login + Excel export / daily newsletter]` |
-| SPAC data: SPACInsider / SPAC Research / Boardroom Alpha | `[FILL IN: which ones, and whether SPACInsider MCP access is enabled]` |
-| Market data (prices, volume, shares, market cap) | `[FILL IN: Bloomberg / FactSet / API vendor]` |
+| Report title | **Clover Capital Quarterly Micro and Small Cap PIPEs Report** (set 2026-12-02, D-010) |
+| SEC User-Agent (required by EDGAR) | "Helena Partners" + Brian's Helena email, read from env `SEC_USER_AGENT` (never committed). On any SEC throttling, pause all workers for a cooldown (D-011) |
+| Anthropic API key (extraction) | env `ANTHROPIC_API_KEY`; budget: the existing $340/month credit (D-012) |
+| PrivateRaise (The Deal) access | PIPE Daily emails in Gmail (Helena-held subscription; approved for internal recall measurement) + web login in Brian's Chrome (D-013) |
+| DilutionTracker access | Web login in Brian's Chrome (D-013) |
+| ListingTrack (formerly SPAC Track) access | Web login in Brian's Chrome (D-013) |
+| SPAC data: SPACInsider / SPAC Research / Boardroom Alpha | Web logins in Brian's Chrome (D-013); no SPACInsider MCP in the cloud session |
+| Market data (prices, volume, shares, market cap) | Bloomberg (Brian pulls on request; existing Bloomberg pull in the shadow fund admin). License question flagged for counsel (D-014) |
 | Clover Capital brand assets (logo, colors, fonts) | `[FILL IN path]` (if none exist, propose a simple Clover Capital identity in Phase 6 for Brian to approve; do not use Helena branding) |
 | Pilot quarter | Q3 2026 (Jul 1 – Sep 30, 2026) |
 | First paid edition | Q4 2026 + FY2026 annual review |

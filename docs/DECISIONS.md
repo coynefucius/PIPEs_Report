@@ -3,6 +3,40 @@
 Every change to `docs/SPEC.md`, and every methodology or engineering decision the spec leaves open, is
 recorded here with its date and reason. Newest first.
 
+## 2026-12-02: Phase 0 sign-off answers (SPEC §0 filled in)
+
+- **D-010 Report title:** "Clover Capital Quarterly Micro and Small Cap PIPEs Report" (Brian, 2026-12-02;
+  supersedes the working title). Set in `config.yaml` `publisher.report_title`.
+- **D-011 SEC User-Agent:** "Helena Partners" plus Brian's Helena email (Brian, 2026-12-02). It lives
+  only in the environment (`SEC_USER_AGENT`), never in git. Brian's rule: if we ever push up against
+  throttle limits, pause and wait for a cooldown. Implemented as a shared cooldown: any 429 or throttling
+  403 pauses **every** worker on the shared limiter for 600 s (SEC's documented block length; configurable
+  `sec.throttle_cooldown_seconds`), then resumes. A 4th throttle in one run stops the run
+  (`sec.max_cooldowns_per_run`). Ordinary 5xx errors keep the short exponential backoff.
+- **D-012 LLM budget:** extraction runs on the existing $340/month Anthropic credit. Phase 2 will add a
+  hard spend cap per run and log token spend in `RUN_LOG.md`.
+- **D-013 Vendor access through Brian's logged-in Chrome.** Brian is logged in to PrivateRaise,
+  DilutionTracker, ListingTrack and the SPAC services. Claude in Chrome is **not reachable from the cloud
+  session** (no browser tools, no connected computer, checked 2026-12-02), so vendor pulls run from a
+  Claude session on Brian's computer and drop exports into a shared folder the pipeline ingests. Only
+  the vendors' own export/download features are used; no page scraping (CLAUDE.md). PrivateRaise use for
+  the Phase 1 recall test is approved (Brian, 2026-12-02); PIPE Daily emails are the interim feed.
+- **D-014 Market data from Bloomberg.** Brian can pull any Bloomberg data needed, and a Bloomberg pull
+  already exists in the shadow fund admin. **Flag for counsel (adds to SPEC §19):** Bloomberg Terminal
+  data is licensed to the subscriber, and its terms generally restrict redistribution. Prices, returns
+  and market caps published in a paid report sold by a different entity (Clover, on a Helena
+  subscription) may need Bloomberg's consent or a data license. Only the price-pull mechanism and price
+  files will be read from the shadow fund admin, never positions, trades or other fund data.
+- **D-015 Storage (delegated to Claude).** Raw EDGAR files are a rebuildable cache: every file's sha256
+  is recorded in the database, so a re-download is verified byte-for-byte against the original, and SEC
+  never changes a filed accession. What cannot be rebuilt is our own work (reviewed terms, reviewer
+  decisions, entity merges, vendor records, edition freezes). That goes to a **private GitHub data
+  repository** as Parquet snapshots (`EXPORT DATABASE`) after each run, plus one GitHub Release per edition
+  holding the DuckDB file and an archive of every filing document the edition cites. Reasons: no new
+  credentials (GitHub already works from cloud sessions and scheduled runs), full version history as an
+  audit trail, private, free at this size. Move to a cloud bucket if snapshots outgrow ~2 GB. Needs
+  Brian's OK to create the repository.
+
 ## 2026-12-01: Phase 0
 
 - **D-001 Package name `pipereport`, not `pipes`.** Python 3.12's standard library still ships a

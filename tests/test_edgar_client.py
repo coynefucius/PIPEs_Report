@@ -4,7 +4,7 @@ from datetime import date
 import httpx
 import pytest
 
-from pipereport.edgar.client import (EdgarClient, EdgarHTTPError, NotFoundError,
+from pipereport.edgar.client import (EdgarClient, EdgarHTTPError, EdgarThrottledError, NotFoundError,
                                      UndeclaredUserAgentError)
 from pipereport.ratelimit import RateLimiter
 from pipereport.storage.rawstore import HttpCache, RawStore
@@ -12,12 +12,28 @@ from pipereport.storage.rawstore import HttpCache, RawStore
 UA = "Test Org ops@example.org"
 
 
+class FakeClock:
+    def __init__(self):
+        self.t = 1000.0
+        self.sleeps = []
+
+    def __call__(self):
+        return self.t
+
+    def sleep(self, s):
+        self.sleeps.append(s)
+        self.t += s
+
+
 def make_client(tmp_path, handler, ua=UA, **kw):
+    """Client whose backoff sleeps go to `sleeps` and whose limiter runs on a fake clock."""
     sleeps = []
-    lim = RateLimiter(rate=1000, burst=1)
+    clk = FakeClock()
+    lim = RateLimiter(rate=1000, burst=1, clock=clk, sleep=clk.sleep)
     c = EdgarClient(ua, lim, HttpCache(tmp_path / "cache"), RawStore(tmp_path / "raw"),
                     transport=httpx.MockTransport(handler), sleep=sleeps.append,
                     fetch_log_dir=tmp_path / "logs", today=lambda: date(2026, 12, 1), **kw)
+    c.clock = clk
     return c, sleeps
 
 
@@ -56,12 +72,23 @@ def test_sec_undeclared_403_is_not_retried(tmp_path):
     assert len(calls) == 1
 
 
-def test_retries_429_with_retry_after_then_succeeds(tmp_path):
+def test_throttle_pauses_for_full_cooldown_then_resumes(tmp_path):
     responses = iter([httpx.Response(429, headers={"retry-after": "7"}),
+                      httpx.Response(403, content=b"Request Rate Threshold Exceeded"),
                       httpx.Response(503), httpx.Response(200, content=b"{}")])
     c, sleeps = make_client(tmp_path, lambda r: next(responses))
     assert c.submissions(1) == {}
-    assert sleeps[0] == 7.0 and len(sleeps) == 2 and c.stats["retries"] == 2
+    assert c.stats["cooldowns"] == 2
+    # each throttle waits out the full 600 s cooldown on the shared limiter, not the 7 s Retry-After
+    assert sum(1 for s in c.clock.sleeps if s >= 599) == 2
+    assert len(sleeps) == 1 and c.stats["retries"] == 1  # the 503 uses ordinary short backoff
+
+
+def test_stops_after_max_cooldowns(tmp_path):
+    c, _ = make_client(tmp_path, lambda r: httpx.Response(429), max_cooldowns=3)
+    with pytest.raises(EdgarThrottledError):
+        c.submissions(1)
+    assert c.stats["cooldowns"] == 3
 
 
 def test_gives_up_after_max_retries(tmp_path):
